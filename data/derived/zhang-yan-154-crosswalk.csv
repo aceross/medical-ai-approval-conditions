@@ -1,0 +1,155 @@
+row_num,authority,registration_digits,device_name,approval_date,class,review_procedure,crosswalk_category
+1,NMPA,20203210035,Coronary Artery CT Fractional Flow Reserve (FFR) Calculation Software,2020/1/14,Ⅲ,Innovation,in_cohort_35
+2,NMPA,20203210080,Electrocardiogram (ECG) Analysis Software,2020/1/22,Ⅲ,Standard,cat21_ecg_excluded
+3,NMPA,20203070658,Electrocardiograph,2020/7/22,Ⅲ,Standard,roster_class3_non_cat21_ecg
+4,NMPA,20203210686,Diabetic Retinopathy Fundus Image Auxiliary Diagnosis Software,2020/8/7,Ⅲ,Innovation,in_cohort_35
+5,NMPA,20203210687,Diabetic Retinopathy Fundus Image Auxiliary Diagnosis Software,2020/8/7,Ⅲ,Innovation,in_cohort_35
+6,NMPA,20203210844,Coronary Artery CT Angiography Image Vessel Stenosis Auxiliary Triage Software,2020/11/3,Ⅲ,Innovation,in_cohort_35
+7,NMPA,20203210862,Fracture CT Image Auxiliary Detection Software,2020/11/9,Ⅲ,Standard,cat21_unreviewed:registrant_ai_description_initial_scope_unresolved
+8,NMPA,20203210920,Pulmonary Nodule CT Image Auxiliary Detection Software,2020/11/30,Ⅲ,Innovation,in_cohort_35
+9,NMPA,20203210839,Pulmonary Nodule CT Image Auxiliary Detection Software,2020/12/11,Ⅲ,Standard,cat21_unreviewed:registrant_ai_description_initial_scope_unresolved
+10,NMPA,20213210032,Radiation Therapy Contouring Software,2021/1/15,Ⅲ,Standard,cat21_unreviewed:registrant_ai_description_initial_scope_unresolved
+11,NMPA,20213070059,Multi-Channel Electrocardiograph,2021/1/26,Ⅲ,Standard,roster_class3_non_cat21_ecg
+12,NMPA,20213210177,Pediatric Hand X-ray Image Auxiliary Bone Age Assessment Software,2021/3/18,Ⅲ,Priority,in_cohort_35
+13,NMPA,20213210211,Pneumonia CT Image Auxiliary Triage and Assessment Software,2021/3/26,Ⅲ,Emergency Review,cat21_unreviewed:initial_eligibility_unresolved
+14,NMPA,20213210210,Pneumonia CT Image Auxiliary Triage and Assessment Software,2021/3/26,Ⅲ,Emergency Review,cat21_unreviewed:registrant_ai_description_initial_scope_unresolved
+15,NMPA,20213210270,Coronary Artery CT Fractional Flow Reserve (FFR) Calculation Software,2021/4/14,Ⅲ,Innovation,cat21_unreviewed:corroborated_early_ai_scope_unresolved
+16,NMPA,20213210308,Fracture X-ray Image Auxiliary Detection Software,2021/4/28,Ⅲ,Standard,cat21_unreviewed:registrant_ai_description_initial_scope_unresolved
+17,NMPA,20213210422,Diabetic Retinopathy Fundus Image Auxiliary Diagnosis Software,2021/6/8,Ⅲ,Standard,cat21_unreviewed:regional_ai_label_initial_scope_unresolved
+18,NMPA,20213210471,Pulmonary Nodule CT Image Auxiliary Detection Software,2021/6/24,Ⅲ,Standard,cat21_unreviewed:registrant_ai_description_initial_scope_unresolved
+19,NMPA,20213210574,Coronary Artery CT Fractional Flow Reserve (FFR) Calculation Software,2021/7/29,Ⅲ,Innovation,cat21_unreviewed:initial_eligibility_unresolved
+20,NMPA,20213210607,Pneumonia CT Image Auxiliary Triage and Assessment Software,2021/8/6,Ⅲ,Standard,cat21_unreviewed:registrant_ai_description_initial_scope_unresolved
+21,NMPA,20213210612,Pneumonia CT Image Auxiliary Triage and Assessment Software,2021/8/16,Ⅲ,Standard,cat21_unreviewed:corroborated_early_ai_scope_unresolved
+22,NMPA,20213210911,Pneumonia CT Image Auxiliary Triage and Assessment Software,2021/11/12,Ⅲ,Standard,cat21_unreviewed:registrant_ai_description_initial_scope_unresolved
+23,NMPA,20213210968,Pulmonary Nodule CT Image Auxiliary Triage Software,2021/11/18,Ⅲ,Standard,cat21_unreviewed:initial_eligibility_unresolved
+24,NMPA,20213211007,Pneumonia CT Image Auxiliary Triage and Assessment Software,2021/12/1,Ⅲ,Standard,cat21_unreviewed:regional_ai_label_initial_scope_unresolved
+25,NMPA,20213211094,Pulmonary Nodule CT Image Auxiliary Detection Software,2021/12/23,Ⅲ,Standard,cat21_unreviewed:registrant_ai_description_initial_scope_unresolved
+26,NMPA,20223210295,Pediatric Hand X-ray Image Auxiliary Bone Age Assessment Software,2022/3/2,Ⅲ,Standard,cat21_unreviewed:initial_eligibility_unresolved
+27,NMPA,20223210309,Intracranial Hemorrhage CT Image Auxiliary Triage Software,2022/3/9,Ⅲ,Innovation,in_cohort_35
+28,NMPA,20223210445,Diabetic Retinopathy Fundus Image Auxiliary Diagnosis Software,2022/4/6,Ⅲ,Standard,cat21_unreviewed:initial_eligibility_unresolved
+29,NMPA,20223210482,Head and Neck CT Angiography Image Auxiliary Assessment Software,2022/4/12,Ⅲ,Standard,cat21_unreviewed:regional_ai_label_initial_scope_unresolved
+30,NMPA,20223210572,Chest Fracture CT Image Auxiliary Triage Software,2022/4/29,Ⅲ,Standard,cat21_unreviewed:registrant_ai_description_initial_scope_unresolved
+31,NMPA,20223210575,Pulmonary Nodule CT Image Auxiliary Detection Software,2022/4/29,Ⅲ,Standard,cat21_unreviewed:regional_ai_label_initial_scope_unresolved
+32,NMPA,20223210570,Pulmonary Nodule CT Image Auxiliary Detection Software,2022/4/29,Ⅲ,Standard,cat21_unreviewed:regional_ai_label_initial_scope_unresolved
+33,NMPA,20223210625,Pulmonary Nodule CT Image Auxiliary Detection Software,2022/5/13,Ⅲ,Standard,in_cohort_35
+34,NMPA,20223210687,Pulmonary Nodule CT Image Auxiliary Detection Software,2022/5/26,Ⅲ,Standard,cat21_unreviewed:registrant_ai_description_initial_scope_unresolved
+35,NMPA,20223210775,Intracranial Hemorrhage CT Image Auxiliary Triage Software,2022/6/27,Ⅲ,Standard,cat21_unreviewed:registrant_ai_description_initial_scope_unresolved
+36,NMPA,20223210896,Diabetic Retinopathy Fundus Image Auxiliary Diagnosis Software,2022/7/13,Ⅲ,Standard,cat21_unreviewed:initial_eligibility_unresolved
+37,Henan,20222210875,Endoscopic Image Processing Auxiliary Examination Software,2022/7/15,Ⅱ,Standard,provincial_class_ii
+38,NMPA,20223210981,Electronic Colonoscopy Image Auxiliary Detection Software for Colorectal Polyps,2022/8/2,Ⅲ,Innovation,in_cohort_35
+39,NMPA,20223211038,Cerebral Ischemia Image Auxiliary Assessment Software,2022/8/4,Ⅲ,Standard,cat21_unreviewed:initial_eligibility_unresolved
+40,NMPA,20223211099,Cardiovascular CT Image Auxiliary Assessment Software,2022/8/16,Ⅲ,Standard,cat21_unreviewed:registrant_ai_description_initial_scope_unresolved
+41,NMPA,20223211102,Diabetic Retinopathy Fundus Image Auxiliary Diagnosis Software,2022/8/16,Ⅲ,Standard,cat21_unreviewed:regional_ai_label_initial_scope_unresolved
+42,NMPA,20223211081,Fundus Image Auxiliary Diagnosis Software for Fundus Lesions,2022/8/16,Ⅲ,Standard,cat21_unreviewed:regional_ai_label_initial_scope_unresolved
+43,NMPA,20223210998,Thoracic Spine CT Image Auxiliary Assessment Software,2022/8/16,Ⅲ,Standard,transcription_mismatch_in_zhang_yan
+44,NMPA,20223211140,Fundus Image Auxiliary Diagnosis Software for Chronic Glaucomatous Optic Neuropathy,2022/8/31,Ⅲ,Innovation,in_cohort_35
+45,NMPA,20223211142,Dynamic Electrocardiogram (ECG) Analysis Software,2022/9/1,Ⅲ,Standard,cat21_ecg_excluded
+46,Hunan,20222211824,Gynecological Microecology Auxiliary Analysis Software,2022/9/29,Ⅱ,Standard,provincial_class_ii
+47,NMPA,20223211346,Intracranial Aneurysm Surgery Planning Software,2022/10/11,Ⅲ,Innovation,cat21_unreviewed:initial_eligibility_unresolved
+48,NMPA,20223211374,Pulmonary Tuberculosis X-ray Image Auxiliary Assessment Software,2022/10/20,Ⅲ,Priority,cat21_unreviewed:initial_eligibility_unresolved
+49,Fujian,20222210119,Bone Density CT Image Auxiliary Detection Software,2022/10/21,Ⅱ,Standard,provincial_class_ii
+50,NMPA,20223211426,Electrocardiogram (ECG) Analysis Software,2022/10/26,Ⅲ,Standard,cat21_ecg_excluded
+51,NMPA,20223211473,Peripheral Blood Cell Image White Blood Cell Auxiliary Recognition Software,2022/11/4,Ⅲ,Standard,cat21_unreviewed:registrant_ai_description_initial_scope_unresolved
+52,NMPA,20233210006,Breast X-ray Image Auxiliary Detection Software,2023/1/5,Ⅲ,Standard,cat21_unreviewed:near_approval_udi_initial_scope_unresolved
+53,NMPA,20233210146,Coronary Artery CT Fractional Flow Reserve (FFR) Calculation Software,2023/2/3,Ⅲ,Standard,cat21_unreviewed:regional_ai_label_initial_scope_unresolved
+54,NMPA,20233210186,Coronary Artery CT Angiography Image Vessel Stenosis Auxiliary Assessment Software,2023/2/22,Ⅲ,Standard,cat21_unreviewed:regional_ai_label_initial_scope_unresolved
+55,NMPA,20233210216,Coronary Artery CT Angiography Image Vessel Stenosis Auxiliary Assessment Software,2023/2/27,Ⅲ,Standard,cat21_unreviewed:initial_eligibility_unresolved
+56,NMPA,20233210249,Electrocardiogram (ECG) Atrial Fibrillation Analysis Software,2023/3/7,Ⅲ,Standard,cat21_ecg_excluded
+57,NMPA,20233210272,Cervical Cytology Digital Pathology Image Computer-Aided Analysis Software,2023/3/8,Ⅲ,Standard,in_cohort_35
+58,NMPA,20233210450,Coronary Artery CT Fractional Flow Reserve (FFR) Calculation Software,2023/4/4,Ⅲ,Innovation,cat21_reviewed_excluded_ctaplus
+59,NMPA,20233210405,Intracranial Hemorrhage CT Image Auxiliary Triage Software,2023/4/10,Ⅲ,Standard,cat21_unreviewed:regional_ai_label_initial_scope_unresolved
+60,Guizhou,20182210010,Lung Digital Medical Image Processing Software,2023/4/10,Ⅱ,Standard,provincial_class_ii
+61,NMPA,20233210530,Pulmonary Nodule CT Image Auxiliary Detection Software,2023/4/23,Ⅲ,Standard,cat21_unreviewed:registrant_ai_description_initial_scope_unresolved
+62,NMPA,20233210568,Rib Fracture CT Image Auxiliary Detection Software,2023/4/28,Ⅲ,Standard,cat21_unreviewed:registrant_ai_description_initial_scope_unresolved
+63,NMPA,20233210629,Electronic Lower Gastrointestinal Endoscopy Image Auxiliary Detection Software for Intestinal Polyps,2023/5/12,Ⅲ,Innovation,in_cohort_35
+64,NMPA,20233210695,Rib Fracture CT Image Auxiliary Detection Software,2023/5/31,Ⅲ,Standard,cat21_unreviewed:regional_ai_label_initial_scope_unresolved
+65,NMPA,20233210707,Electronic Endoscopy Image Auxiliary Detection Software for Colonic Polyps,2023/6/1,Ⅲ,Innovation,in_cohort_35
+66,Liaoning,20232210056,Coronary Artery CT Angiography Image Vessel Auxiliary Processing Software,2023/7/4,Ⅱ,Standard,provincial_class_ii
+67,Yunnan,20232210030,CT Image Processing Software,2023/7/4,Ⅱ,Standard,provincial_class_ii
+68,Yunnan,20232210031,DSA Image Processing Software,2023/7/4,Ⅱ,Standard,provincial_class_ii
+69,Yunnan,20232210032,MR Image Processing Software,2023/7/10,Ⅱ,Standard,provincial_class_ii
+70,NMPA,20233210974,Breast X-ray Image Auxiliary Detection Software,2023/7/13,Ⅲ,Standard,cat21_unreviewed:initial_eligibility_unresolved
+71,NMPA,20233210976,Ischemic Stroke CT Image Auxiliary Assessment Software,2023/7/13,Ⅲ,Standard,in_cohort_35
+72,Shanghai,20232210198,Lung CT Medical Image Processing Software,2023/7/28,Ⅱ,Standard,provincial_class_ii
+73,NMPA,20233211066,Coronary Artery CT Angiography Image Vessel Stenosis Auxiliary Assessment Software,2023/8/1,Ⅲ,Standard,cat21_unreviewed:near_approval_udi_initial_scope_unresolved
+74,NMPA,20233211114,Coronary Artery CT Angiography Image Vessel Stenosis Auxiliary Assessment Software,2023/8/4,Ⅲ,Standard,cat21_unreviewed:near_approval_udi_initial_scope_unresolved
+75,Guangdong,20232211491,Great Vessel CT Image Processing Software,2023/9/12,Ⅱ,Standard,provincial_class_ii
+76,NMPA,20233211362,Magnetic Resonance Image Auxiliary Assessment Software,2023/9/19,Ⅲ,Standard,cat21_unreviewed:initial_eligibility_unresolved
+77,NMPA,20233211543,Orthopedic Surgery Simulation Software,2023/10/23,Ⅲ,Innovation,in_cohort_35
+78,NMPA,20233211548,Head and Neck CT Angiography Image Auxiliary Assessment Software,2023/10/25,Ⅲ,Standard,cat21_unreviewed:initial_eligibility_unresolved
+79,Beijing,20232210688,CT Image Processing Software,2023/10/30,Ⅱ,Standard,provincial_class_ii
+80,NMPA,20233211594,Pulmonary Nodule CT Image Auxiliary Detection Software,2023/11/1,Ⅲ,Standard,cat21_unreviewed:registrant_ai_description_initial_scope_unresolved
+81,NMPA,20233211648,Electronic Lower Gastrointestinal Endoscopy Image Auxiliary Detection Software for Intestinal Polyps,2023/11/8,Ⅲ,Standard,cat21_unreviewed:registrant_ai_description_initial_scope_unresolved
+82,NMPA,20233211650,Thyroid Nodule Ultrasound Image Auxiliary Diagnosis Software,2023/11/8,Ⅲ,Standard,cat21_unreviewed:near_approval_udi_initial_scope_unresolved
+83,NMPA,20233211732,Intracranial Aneurysm CT Angiography Image Auxiliary Triage Software,2023/11/22,Ⅲ,Standard,cat21_unreviewed:near_approval_udi_initial_scope_unresolved
+84,NMPA,20233211737,Pediatric Hand X-ray Image Auxiliary Bone Age Assessment Software,2023/11/22,Ⅲ,Standard,cat21_unreviewed:near_approval_udi_initial_scope_unresolved
+85,NMPA,20233211772,Focal Liver Lesion MR Image Auxiliary Triage Software,2023/11/28,Ⅲ,Standard,in_cohort_35
+86,NMPA,20233211836,Pulmonary Nodule CT Image Auxiliary Detection Software,2023/12/4,Ⅲ,Standard,cat21_unreviewed:initial_eligibility_unresolved
+87,Shanghai,20232210338,CT Image Processing Software,2023/12/10,Ⅱ,Standard,provincial_class_ii
+88,Shanghai,20232210342,Coronary CT Image 3D Reconstruction Software,2023/12/14,Ⅱ,Standard,provincial_class_ii
+89,NMPA,20233212016,Chest CT Image Processing and Analysis Software,2023/12/25,Ⅲ,Standard,cat21_unreviewed:registrant_ai_description_initial_scope_unresolved
+90,NMPA,20243210066,Pulmonary Nodule CT Image Auxiliary Detection Software,2024/1/9,Ⅲ,Standard,cat21_unreviewed:registrant_ai_description_initial_scope_unresolved
+91,Shanghai,20242210020,Head and Neck Artery CT Image 3D Reconstruction Software,2024/1/16,Ⅱ,Standard,provincial_class_ii
+92,NMPA,20243210226,Dynamic Electrocardiogram (ECG) Analysis Software,2024/1/31,Ⅲ,Standard,cat21_ecg_excluded
+93,NMPA,20243210223,Rib Fracture CT Image Auxiliary Detection Software,2024/1/31,Ⅲ,Standard,cat21_unreviewed:initial_eligibility_unresolved
+94,NMPA,20243210396,Intracranial Aneurysm CT Angiography Image Auxiliary Detection Software,2024/3/1,Ⅲ,Innovation,in_cohort_35
+95,NMPA,20243210509,Liver and Kidney Surgery Planning Software,2024/3/13,Ⅲ,Standard,cat21_unreviewed:near_approval_udi_initial_scope_unresolved
+96,Shanghai,20242210082,Medical Image Processing Software,2024/3/20,Ⅱ,Standard,provincial_class_ii
+97,NMPA,20243210597,Coronary Artery CT Fractional Flow Reserve (FFR) Calculation Software,2024/3/26,Ⅲ,Standard,cat21_unreviewed:initial_eligibility_unresolved
+98,Guangdong,20232210410,Gastrointestinal Tract Image Processing Software,2024/3/26,Ⅱ,Standard,provincial_class_ii
+99,NMPA,20243210594,Head and Neck CT Angiography Image Auxiliary Assessment Software,2024/3/26,Ⅲ,Standard,cat21_unreviewed:near_approval_udi_initial_scope_unresolved
+100,NMPA,20243210616,Coronary Artery CT Angiography Image Vessel Stenosis Auxiliary Assessment Software,2024/3/28,Ⅲ,Standard,cat21_unreviewed:initial_eligibility_unresolved
+101,NMPA,20243210604,Intracranial Aneurysm CT Angiography Image Auxiliary Triage Software,2024/3/28,Ⅲ,Standard,cat21_unreviewed:registrant_ai_description_initial_scope_unresolved
+102,NMPA,20243210615,Intracranial Hemorrhage CT Image Auxiliary Triage Software,2024/3/28,Ⅲ,Standard,cat21_unreviewed:initial_eligibility_unresolved
+103,NMPA,20243210666,Intracranial Hemorrhage CT Image Auxiliary Triage Software,2024/4/11,Ⅲ,Standard,cat21_unreviewed:registrant_ai_description_initial_scope_unresolved
+104,NMPA,20243210715,Dynamic Electrocardiogram (ECG) Analysis Software,2024/4/17,Ⅲ,Standard,cat21_ecg_excluded
+105,NMPA,20243210771,Coronary Artery CT Fractional Flow Reserve (FFR) Calculation Software,2024/4/26,Ⅲ,Standard,cat21_unreviewed:near_approval_udi_initial_scope_unresolved
+106,Guangdong,20242210645,Chest CT Image Processing Software,2024/5/13,Ⅱ,Standard,provincial_class_ii
+107,NMPA,20243211096,Coronary Artery CT Angiography Image Vessel Stenosis Auxiliary Assessment Software,2024/6/11,Ⅲ,Standard,cat21_unreviewed:registrant_ai_description_initial_scope_unresolved
+108,NMPA,20243211116,Chest CT Image Processing and Analysis Software,2024/6/18,Ⅲ,Standard,cat21_unreviewed:near_approval_udi_initial_scope_unresolved
+109,NMPA,20243211109,Fundus Image Auxiliary Diagnosis Software for Fundus Lesions,2024/6/18,Ⅲ,Innovation,in_cohort_35
+110,NMPA,20243211196,Coronary Artery CT Angiography Image Auxiliary Assessment Software,2024/7/2,Ⅲ,Standard,cat21_unreviewed:near_approval_udi_initial_scope_unresolved
+111,NMPA,20243211300,Focal Liver Lesion MR Image Auxiliary Assessment Software,2024/7/23,Ⅲ,Standard,cat21_unreviewed:registrant_ai_description_initial_scope_unresolved
+112,NMPA,20243211423,Focal Liver Lesion CT Image Auxiliary Detection Software,2024/8/5,Ⅲ,Standard,cat21_unreviewed:near_approval_udi_initial_scope_unresolved
+113,Beijing,20242210408,Medical Image Processing Software,2024/8/5,Ⅱ,Standard,provincial_class_ii
+114,Beijing,20242210407,Medical Image Processing Software,2024/8/5,Ⅱ,Standard,provincial_class_ii
+115,NMPA,20243211446,Aortic Dissection CT Angiography Image Auxiliary Assessment Software,2024/8/9,Ⅲ,Standard,in_cohort_35
+116,NMPA,20243211562,Electrocardiogram (ECG) Analysis Software,2024/8/23,Ⅲ,Standard,cat21_ecg_excluded
+117,NMPA,20243211567,Intracranial Aneurysm MR Angiography Image Auxiliary Detection Software,2024/8/23,Ⅲ,Standard,in_cohort_35
+118,Shanghai,20242210288,Bone Density CT Image Auxiliary Detection Software,2024/8/27,Ⅱ,Standard,provincial_class_ii
+119,Beijing,20242210492,Liver CT Image Processing Software,2024/9/12,Ⅱ,Standard,provincial_class_ii
+120,NMPA,20243211863,Intracranial Hemorrhage CT Image Auxiliary Triage Software,2024/9/19,Ⅲ,Standard,cat21_unreviewed:near_approval_udi_initial_scope_unresolved
+121,NMPA,20243211866,Pulmonary Embolism CT Angiography Image Auxiliary Triage Software,2024/9/19,Ⅲ,Standard,in_cohort_35
+122,NMPA,20243211923,Intracranial Aneurysm CT Angiography Image Auxiliary Detection Software,2024/9/25,Ⅲ,Innovation,in_cohort_35
+123,NMPA,20243211932,Pulmonary Nodule CT Image Auxiliary Detection Software,2024/9/29,Ⅲ,Standard,in_cohort_35
+124,NMPA,20243212113,Breast X-ray Image Auxiliary Detection Software,2024/10/24,Ⅲ,Standard,cat21_unreviewed:registrant_ai_description_initial_scope_unresolved
+125,Jiangsu,20242212085,Chromosome Karyotype Analysis Software,2024/10/29,Ⅱ,Standard,provincial_class_ii
+126,NMPA,20243212363,Aortic Dissection CT Angiography Image Auxiliary Triage Software,2024/11/21,Ⅲ,Standard,in_cohort_35
+127,NMPA,20243212339,Cerebral Ischemia Image Auxiliary Assessment Software,2024/11/21,Ⅲ,Standard,cat21_unreviewed:initial_eligibility_unresolved
+128,Beijing,20242210736,Quantitative CT (QCT) Bone Density Auxiliary Detection Software,2024/11/29,Ⅱ,Standard,provincial_class_ii
+129,NMPA,20243212456,Intracranial Hemorrhage CT Image Auxiliary Triage Software,2024/12/5,Ⅲ,Standard,cat21_unreviewed:registrant_ai_description_initial_scope_unresolved
+130,Shanghai,20242210426,Medical Imaging Enhancement Software,2024/12/10,Ⅱ,Standard,provincial_class_ii
+131,NMPA,20243212500,Focal Liver Lesion CT Image Auxiliary Detection Software,2024/12/13,Ⅲ,Standard,cat21_unreviewed:initial_eligibility_unresolved
+132,NMPA,20243212624,Coronary Artery Calcium Score Auxiliary Assessment Software,2024/12/17,Ⅲ,Standard,cat21_unreviewed:registrant_ai_description_initial_scope_unresolved
+133,NMPA,20243212606,Electronic Lower Gastrointestinal Endoscopy Image Auxiliary Detection Software for Intestinal Polyps,2024/12/17,Ⅲ,Innovation,in_cohort_35
+134,NMPA,20243212627,Pulmonary Nodule CT Image Auxiliary Detection Software,2024/12/23,Ⅲ,Standard,cat21_unreviewed:near_approval_udi_initial_scope_unresolved
+135,Fujian,20252210022,Digestive Endoscopy Medical Image Processing Software,2025/1/9,Ⅱ,Standard,provincial_class_ii
+136,NMPA,20253210066,Radiation Therapy Contouring Software,2025/1/10,Ⅲ,Standard,cat21_unreviewed:registrant_ai_description_initial_scope_unresolved
+137,NMPA,20253210214,Coronary Artery CT Angiography Image Vessel Stenosis Auxiliary Assessment Software,2025/1/20,Ⅲ,Standard,cat21_unreviewed:registrant_ai_description_initial_scope_unresolved
+138,NMPA,20253210380,Cervical Cell Digital Pathology Image Auxiliary Diagnosis Software,2025/2/11,Ⅲ,Standard,cat21_unreviewed:corroborated_early_ai_scope_unresolved
+139,NMPA,20253210395,Dental Panoramic Tomography Image Auxiliary Detection Software for Dental Caries,2025/2/18,Ⅲ,Standard,in_cohort_35
+140,NMPA,20253210397,Head and Neck CT Angiography Image Auxiliary Detection Software,2025/2/18,Ⅲ,Standard,cat21_unreviewed:near_approval_udi_initial_scope_unresolved
+141,NMPA,20253210435,Pulmonary Embolism CT Angiography Image Auxiliary Triage Software,2025/2/26,Ⅲ,Standard,in_cohort_35
+142,NMPA,20253210506,Breast Ultrasound Image Auxiliary Detection Software,2025/3/6,Ⅲ,Standard,in_cohort_35
+143,NMPA,20253210557,Thyroid Nodule Ultrasound Image Auxiliary Diagnosis Software,2025/3/12,Ⅲ,Standard,in_cohort_35
+144,Shanghai,20252210098,Chromosome Analysis Software,2025/3/14,Ⅱ,Standard,provincial_class_ii
+145,NMPA,20253210620,Pediatric Hand X-ray Image Auxiliary Bone Age Assessment Software,2025/3/21,Ⅲ,Standard,cat21_unreviewed:registrant_ai_description_initial_scope_unresolved
+146,NMPA,20253210663,Lung Surgery Planning Software,2025/3/26,Ⅲ,Standard,cat21_unreviewed:corroborated_early_ai_scope_unresolved
+147,Sichuan,20252070032,Integrated Sleep Monitoring Workstation,2025/4/1,Ⅱ,Standard,provincial_class_ii
+148,NMPA,20253210775,Radiation Therapy Clinical Management Software,2025/4/17,Ⅲ,Standard,cat21_unreviewed:regional_ai_label_initial_scope_unresolved
+149,NMPA,20253210884,Neurosurgery Planning Software,2025/4/29,Ⅲ,Standard,cat21_unreviewed:registrant_ai_description_initial_scope_unresolved
+150,Zhejiang,20252211318,Carotid Artery Image Processing Software,2025/4/30,Ⅱ,Standard,provincial_class_ii
+151,Shanghai,20252210205,Orthodontic and Orthognathic Surgery Planning Software,2025/5/22,Ⅱ,Standard,provincial_class_ii
+152,NMPA,20253211157,Coronary Artery CT Angiography Image Vessel Stenosis Auxiliary Assessment Software,2025/6/20,Ⅲ,Standard,cat21_unreviewed:registrant_ai_description_initial_scope_unresolved
+153,Beijing,20252210686,MR Image Processing Software,2025/6/25,Ⅱ,Standard,provincial_class_ii
+154,Shanghai,20252210271,Upper Gastrointestinal Endoscopy Real-time Auxiliary Quality Control Software,2025/6/25,Ⅱ,Standard,provincial_class_ii

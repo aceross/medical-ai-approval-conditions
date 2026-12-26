@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this code or derived dataset, please cite it as below."
+title: "Replication Code and Derived Data for: Testing Clinical Assistance, Mandating Human Oversight: Approval Conditions and Liability in High-Risk Medical AI"
+type: software
+authors:
+  - family-names: Ceross
+    given-names: Aaron
+  - family-names: Han
+    given-names: Yu
+date-released: "2026-12-26"
+repository-code: "https://github.com/aceross/medical-ai-approval-conditions"
+url: "https://github.com/aceross/medical-ai-approval-conditions"
+license: "MIT AND CC-BY-4.0"
+preferred-citation:
+  type: article
+  title: "Testing Clinical Assistance, Mandating Human Oversight: Approval Conditions and Liability in High-Risk Medical AI"
+  authors:
+    - family-names: Ceross
+      given-names: Aaron
+    - family-names: Han
+      given-names: Yu
+  year: 2026
