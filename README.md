@@ -4,7 +4,7 @@ Replication code and derived datasets for:
 
 > Aaron Ceross and Yu Han, *Testing Clinical Assistance, Mandating Human Oversight: Approval Conditions and Liability in High-Risk Medical AI* (2026).
 
-This repository reproduces the empirical tables, sensitivity bounds, inter-reader agreement statistics, external crosswalk, and figures from China's 2020–2025 Class III medical-AI registration frame (13,497 initial certificates, 210 Category 21 software products, 35 corroborated approvals, 31 published CMDE technical reviews, 146 approval-condition clauses, and 134 substantive condition-to-evidence comparisons). Raw bulk UDI XML archives and downloaded third-party PDFs/DOCXs are not redistributed; see `data/source-manifest.csv` for canonical URLs.
+This repository reproduces the empirical tables, sensitivity bounds, inter-reader agreement statistics, external crosswalk, and figures from China's 2020–2025 Class III medical-AI registration frame (13,497 initial certificates, 210 Category 21 software products, 35 corroborated approvals, 31 published CMDE technical reviews, 142 approval-condition clauses, and 130 substantive condition-to-evidence comparisons). Raw bulk UDI XML archives and downloaded third-party PDFs/DOCXs are not redistributed; see `data/source-manifest.csv` for canonical URLs.
 
 ## Quickstart
 
@@ -24,7 +24,8 @@ Pass `--no-png` to `scripts/reproduce_all.py` to generate SVG figures only. Gene
 ## Contents
 
 - `data/derived/` — 11 sanitized analytical CSV/JSON files (see [data/README.md](data/README.md) for row counts, keys, and controlled vocabularies).
-- `data/source-manifest.csv` — Bibliographic register of 240 primary regulatory, judicial, and documentary sources.
+- `data/source-manifest.csv` — Bibliographic register of 241 primary regulatory, judicial, and documentary sources.
+- `supplement/online-supplement.md` — UTF-8 Markdown online supplementary material accompanying the paper (Tables 1–7 and Figure S1 link).
 - `scripts/`
   - `reproduce_all.py` — Validates inputs, runs assertions, writes all CSV/JSON tables, and renders Figures 1 and S1.
   - `compute_metrics.py` — Computes frame counts, role distributions, sensitivity checks, era comparisons, and inter-reader κ / Gwet's AC1.
@@ -43,7 +44,7 @@ Pass `--no-png` to `scripts/reproduce_all.py` to generate SVG figures only. Gene
 | `tables/table4-role-correspondence.csv` | Main Table 4 & Online Supp. Table 4D |
 | `tables/supp-table5a-case-agreement.csv` | Online Supp. Table 5A |
 | `tables/supp-table5b-proposition-agreement.csv` | Online Supp. Table 5B |
-| `tables/supp-table5c-sensitivity-checks.csv` | Online Supp. Table 5C (14 rows) |
+| `tables/supp-table5c-sensitivity-checks.csv` | Online Supp. Table 5C (16 rows) |
 | `tables/supp-table6a-cohort35-register.csv` | Online Supp. Table 6A |
 | `tables/supp-table6b-era-sensitivity.csv` | Online Supp. Table 6B |
 | `tables/supp-table7-evidence-kind-matrix.csv` | Online Supp. Table 7 |

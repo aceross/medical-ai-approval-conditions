@@ -47,40 +47,40 @@ def assert_invariants(results: dict[str, Any]) -> None:
     assert frame["unique_initial_class_iii_total"] == 13497
     assert frame["raw_audit_summary"]["class_iii_certificates"] == 13497
     assert frame["category_21_total"] == 210
-    assert frame["category_21_excluded"] == 19
-    assert frame["category_21_clinical_scope"] == 191
+    assert frame["category_21_excluded"] == 20
+    assert frame["category_21_clinical_scope"] == 190
     assert frame["category_21_corroborated"] == 34
-    assert frame["category_21_unincluded"] == 157
+    assert frame["category_21_unincluded"] == 156
     assert frame["zhang_yan_crosswalk"]["total_rows"] == 154
     assert frame["zhang_yan_crosswalk"]["in_cohort_35"] == 29
 
     # Primary CMDE counts
     assert cmde["cmde_reviews_n"] == 31
     assert cmde["registrants_n"] == 21
-    assert cmde["clauses_total"] == 146
-    assert cmde["clauses_assessable"] == 119
+    assert cmde["clauses_total"] == 142
+    assert cmde["clauses_assessable"] == 115
     assert cmde["clauses_excluded_na"] == 27
-    assert cmde["comparisons_total"] == 161
-    assert cmde["comparisons_substantive"] == 134
+    assert cmde["comparisons_total"] == 157
+    assert cmde["comparisons_substantive"] == 130
     assert g["total"]["direct"] == 3
-    assert g["total"]["partial"] == 45
-    assert g["total"]["partial_p1"] == 9
-    assert g["total"]["partial_p2"] == 36
-    assert g["total"]["aligned"] == 48
+    assert g["total"]["partial"] == 38
+    assert g["total"]["partial_p1"] == 8
+    assert g["total"]["partial_p2"] == 30
+    assert g["total"]["aligned"] == 41
     assert g["total"]["different_proposition"] == 9
-    assert g["total"]["insufficient_information"] == 49
+    assert g["total"]["insufficient_information"] == 52
     assert g["total"]["not_assessed"] == 28
-    assert g["total"]["clause_aligned"] == 46
+    assert g["total"]["clause_aligned"] == 39
 
     # Role splits
     assert g["core_assistance"]["comparisons_substantive"] == 42
-    assert g["core_assistance"]["aligned"] == 30
+    assert g["core_assistance"]["aligned"] == 28
     assert g["core_assistance"]["direct"] == 3
-    assert g["all_non_core"]["comparisons_substantive"] == 92
-    assert g["all_non_core"]["aligned"] == 18
+    assert g["all_non_core"]["comparisons_substantive"] == 88
+    assert g["all_non_core"]["aligned"] == 13
     assert g["all_non_core"]["direct"] == 0
-    assert g["operational_safeguards"]["comparisons_substantive"] == 65
-    assert g["operational_safeguards"]["aligned"] == 18
+    assert g["operational_safeguards"]["comparisons_substantive"] == 61
+    assert g["operational_safeguards"]["aligned"] == 13
     assert cmde["by_role"]["user_competence"]["comparisons_substantive"] == 27
     assert cmde["by_role"]["user_competence"]["clause_aligned"] == 0
 
@@ -89,43 +89,54 @@ def assert_invariants(results: dict[str, Any]) -> None:
     assert er["reviews_n"] == 14
     assert er["clauses_total"] == 38
     assert er["clauses_assessable"] == 31
-    assert er["clause_aligned"] == 4
+    assert er["clause_aligned"] == 3
     assert er["operational_assessable"] == 22
-    assert er["operational_aligned"] == 4
+    assert er["operational_aligned"] == 3
     assert er["comparisons_substantive"] == 34
-    assert er["comparisons"]["aligned"] == 4
+    assert er["comparisons"]["aligned"] == 3
 
     # Paired within-review and 21-registrant LOO
-    assert cmde["paired_within_review"]["non_core_all"]["core_any_aligned"] == 28
-    assert cmde["paired_within_review"]["non_core_all"]["target_any_aligned"] == 12
+    assert cmde["paired_within_review"]["non_core_all"]["core_any_aligned"] == 26
+    assert cmde["paired_within_review"]["non_core_all"]["target_any_aligned"] == 11
     assert cmde["paired_within_review"]["non_core_all"]["target_all_aligned"] == 0
     assert cmde["paired_within_review"]["operational_safeguards"]["paired_reviews_n"] == 21
-    assert cmde["paired_within_review"]["operational_safeguards"]["core_any_aligned"] == 18
-    assert cmde["paired_within_review"]["operational_safeguards"]["target_any_aligned"] == 12
+    assert cmde["paired_within_review"]["operational_safeguards"]["core_any_aligned"] == 16
+    assert cmde["paired_within_review"]["operational_safeguards"]["target_any_aligned"] == 11
     assert cmde["paired_within_review"]["operational_safeguards"]["target_all_aligned"] == 3
     loo = cmde["registrant_loo"]
-    assert (loo["overall_min_pct"], loo["overall_max_pct"]) == (34.2, 40.0)
-    assert (loo["noncore_min_pct"], loo["noncore_max_pct"]) == (18.2, 22.5)
-    assert loo["omit_united_imaging"]["overall_aligned_pct"] == 34.2
-    assert loo["omit_united_imaging"]["noncore_aligned_pct"] == 20.0
+    assert (loo["overall_min_pct"], loo["overall_max_pct"]) == (29.3, 35.3)
+    assert (loo["noncore_min_pct"], loo["noncore_max_pct"]) == (13.1, 17.1)
+    assert loo["omit_united_imaging"]["overall_aligned_pct"] == 29.3
+    assert loo["omit_united_imaging"]["noncore_aligned_pct"] == 14.8
 
     # Era shift
     e1, e2, e1_nr, _ = cmde["era_sensitivity"]
-    assert (e1["reviews_n"], e1["clauses_c"], e1["manual_only_n"], e1["post_market_stated_n"], e1["aligned"], e1["substantive_comparisons_e"]) == (6, 40, 0, 5, 4, 43)
-    assert (e2["reviews_n"], e2["clauses_c"], e2["manual_only_n"], e2["post_market_stated_n"], e2["aligned"], e2["substantive_comparisons_e"]) == (25, 106, 18, 0, 44, 91)
+    assert (e1["reviews_n"], e1["clauses_c"], e1["manual_only_n"], e1["post_market_stated_n"], e1["aligned"], e1["substantive_comparisons_e"]) == (6, 40, 0, 5, 1, 43)
+    assert (e2["reviews_n"], e2["clauses_c"], e2["manual_only_n"], e2["post_market_stated_n"], e2["aligned"], e2["substantive_comparisons_e"]) == (25, 102, 18, 0, 40, 87)
     assert (e1_nr["reviews_n"], e1_nr["clauses_c"], e1_nr["manual_only_n"], e1_nr["post_market_stated_n"]) == (4, 18, 0, 4)
 
-    # Reliability (Panel 5B Stage 3 3-way substantiation)
-    s3_3way = rel["panel_5b_proposition_agreement"]["stage3"]["fields"]["correspondence_3way"]
+    # Reliability (Panel 5B Stage 3 substantiation across all aggregations)
+    s3_fields = rel["panel_5b_proposition_agreement"]["stage3"]["fields"]
+    s3_3way = s3_fields["correspondence_3way"]
     assert s3_3way["agree"] == 20 and s3_3way["n"] == 23
     assert s3_3way["kappa"] == 0.803 and s3_3way["ac1"] == 0.806
+    s3_bin = s3_fields["correspondence_assessable_binary"]
+    assert s3_bin["agree"] == 14 and s3_bin["n"] == 17
+    assert s3_bin["kappa"] == 0.653 and s3_bin["ac1"] == 0.652
+    s3_3lvl = s3_fields["correspondence_assessable_3level"]
+    assert s3_3lvl["agree"] == 10 and s3_3lvl["n"] == 17
+    assert s3_3lvl["kappa"] == 0.367 and s3_3lvl["ac1"] == 0.417
     assert rel["panel_5b_proposition_agreement"]["stage1"]["matched"] == 60
     assert rel["panel_5b_proposition_agreement"]["stage2"]["matched"] == 17
     assert rel["panel_5b_proposition_agreement"]["stage3"]["matched"] == 23
 
-    # Sensitivity baseline (Panel 5C Row 4: prespecified 147 / 150 / 60)
-    r4 = cmde["sensitivity_matrix"][3]
-    assert (r4["clauses_c"], r4["denom_e"], r4["aligned"], r4["aligned_pct"]) == (147, 150, 60, 40.0)
+    # Sensitivity checks (S71-supplemented, 146-clause split, prespecified 147 / 150 / 60)
+    r_s71 = cmde["sensitivity_matrix"][3]
+    assert (r_s71["clauses_c"], r_s71["denom_e"], r_s71["aligned"], r_s71["aligned_pct"]) == (142, 130, 43, 33.1)
+    r_146 = cmde["sensitivity_matrix"][4]
+    assert (r_146["clauses_c"], r_146["denom_e"], r_146["aligned"], r_146["aligned_pct"]) == (146, 134, 48, 35.8)
+    r_pre = cmde["sensitivity_matrix"][5]
+    assert (r_pre["clauses_c"], r_pre["denom_e"], r_pre["aligned"], r_pre["aligned_pct"]) == (147, 150, 60, 40.0)
 
 
 def export_tables(results: dict[str, Any], tables_dir: Path) -> list[str]:

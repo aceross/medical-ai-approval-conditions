@@ -91,23 +91,23 @@ def add_rect(
 
 
 def build_fig1(data: dict) -> str:
-    """Build accessible single-panel Figure 1: Evidentiary Correspondence by Workflow Role (n = 134)."""
-    W, H = 820, 428
+    """Build accessible single-panel Figure 1: Evidentiary Correspondence by Workflow Role (n = 130)."""
+    W, H = 750, 420
     parts: list[str] = [
         f'<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}">',
         f'  <rect x="0" y="0" width="{W}" height="{H}" fill="{WHITE}"/>',
         "  <defs>",
-        '    <pattern id="p1Hatch" patternUnits="userSpaceOnUse" width="5" height="5" patternTransform="rotate(45)">',
-        f'      <rect width="5" height="5" fill="{TOL_BLUE}"/>',
-        '      <line x1="0" y1="0" x2="0" y2="5" stroke="#FFFFFF" stroke-width="1.4"/>',
+        '    <pattern id="p1Hatch" patternUnits="userSpaceOnUse" width="6" height="6" patternTransform="rotate(45)">',
+        f'      <rect width="6" height="6" fill="{TOL_BLUE}"/>',
+        '      <line x1="0" y1="0" x2="0" y2="6" stroke="#FFFFFF" stroke-width="1.45"/>',
         "    </pattern>",
-        '    <pattern id="p2Hatch" patternUnits="userSpaceOnUse" width="5" height="5" patternTransform="rotate(-45)">',
-        f'      <rect width="5" height="5" fill="{TOL_CYAN}"/>',
-        f'      <line x1="0" y1="0" x2="0" y2="5" stroke="{TOL_HC_BLUE}" stroke-width="1.3"/>',
+        '    <pattern id="p2Hatch" patternUnits="userSpaceOnUse" width="6" height="6" patternTransform="rotate(-45)">',
+        f'      <rect width="6" height="6" fill="{TOL_CYAN}"/>',
+        f'      <line x1="0" y1="0" x2="0" y2="6" stroke="{TOL_HC_BLUE}" stroke-width="1.35"/>',
         "    </pattern>",
-        '    <pattern id="diffStipple" patternUnits="userSpaceOnUse" width="5" height="5">',
-        f'      <rect width="5" height="5" fill="{TOL_HC_YELLOW}"/>',
-        '      <circle cx="2.5" cy="2.5" r="1.15" fill="#222222"/>',
+        '    <pattern id="diffStipple" patternUnits="userSpaceOnUse" width="6" height="6">',
+        f'      <rect width="6" height="6" fill="{TOL_HC_YELLOW}"/>',
+        '      <circle cx="3" cy="3" r="1.2" fill="#222222"/>',
         "    </pattern>",
         '    <pattern id="unassessedHatch" patternUnits="userSpaceOnUse" width="6" height="6" patternTransform="rotate(-45)">',
         '      <rect width="6" height="6" fill="#FFFFFF"/>',
@@ -121,35 +121,49 @@ def build_fig1(data: dict) -> str:
     NAVY = TOL_INDIGO
     TRACK = "#F8FAFC"
 
-    leg_row1 = [
-        ("Direct", NAVY, "#1B1152", 1.1, 78),
-        ("Partial P1 (standalone)", "url(#p1Hatch)", NAVY, 1.1, 168),
-        ("Partial P2 (detail omitted)", "url(#p2Hatch)", TOL_HC_BLUE, 1.1, 188),
-        ("Diff. proposition", "url(#diffStipple)", "#664400", 1.1, 140),
-        ("Insuff. info", TOL_GREY, "#555555", 1.1, 102),
-        ("Not assessed", "url(#unassessedHatch)", "#333333", 1.2, 100),
+    # Two-row 3×2 aligned legend (aligned tiers top, unaligned tiers bottom; >= 3:1 contrast strokes)
+    leg_cols = [18.0, 214.0, 468.0]
+    leg_rows = [
+        (
+            11.0,
+            22.0,
+            [
+                ("Direct", NAVY, "#1B1152", 1.1),
+                ("Partial P1 (standalone/pred.)", "url(#p1Hatch)", NAVY, 1.1),
+                ("Partial P2 (detail omitted)", "url(#p2Hatch)", TOL_HC_BLUE, 1.1),
+            ],
+        ),
+        (
+            31.0,
+            42.0,
+            [
+                ("Different proposition", "url(#diffStipple)", "#664400", 1.1),
+                ("Insufficient info", TOL_GREY, "#555555", 1.1),
+                ("Not assessed", "url(#unassessedHatch)", "#333333", 1.2),
+            ],
+        ),
     ]
-    lx = 20.0
-    for lbl, fill, st, sw, step in leg_row1:
-        add_rect(parts, lx, 14, 15, 13, fill=fill, stroke=st, stroke_w=sw)
-        add_text(parts, lx + 20, 25, lbl, size=12, fill=INK)
-        lx += step
-    add_line(parts, 20, 38, 800, 38, stroke="#94A3B8", width=1.0)
+    for y_sw, y_tx, items in leg_rows:
+        for lx, (lbl, fill, st, sw) in zip(leg_cols, items):
+            add_rect(parts, lx, y_sw, 16, 12.5, fill=fill, stroke=st, stroke_w=sw)
+            add_text(parts, lx + 22, y_tx, lbl, size=12.8, fill=INK)
+    add_line(parts, 18, 53, 732, 53, stroke="#94A3B8", width=0.95)
 
-    x_role = 20.0
-    x_sub = 286.0
-    bar_x = 304.0
-    bar_w = 310.0
-    bar_h = 18.0
-    x_dir = 632.0
-    x_aln = 720.0
+    # Column geometry (sized for 6.5 in / 468 pt PDF column: 0.6263 TeX pt/px -> ~8.5 pt vs 10 pt body)
+    x_role = 18.0
+    x_sub = 278.0
+    bar_x = 294.0
+    bar_w = 268.0
+    bar_h = 19.5
+    x_dir = 580.0
+    x_aln = 656.0
 
-    add_text(parts, x_role, 59, "Clinical workflow role", size=12, weight="bold", fill=SUB)
-    add_text(parts, x_sub, 59, "n", size=12, weight="bold", fill=SUB, anchor="end")
-    add_text(parts, bar_x, 59, "Substantive comparison share (0–100%)", size=12, weight="bold", fill=SUB)
-    add_text(parts, x_dir, 59, "Direct", size=12, weight="bold", fill=SUB)
-    add_text(parts, x_aln, 59, "Direct+Part.", size=12, weight="bold", fill=SUB)
-    add_line(parts, 20, 68, 800, 68, stroke=INK, width=1.2)
+    add_text(parts, x_role, 73, "Clinical workflow role", size=13.2, weight="bold", fill=SUB)
+    add_text(parts, x_sub, 73, "n", size=13.2, weight="bold", fill=SUB, anchor="end")
+    add_text(parts, bar_x, 73, "Substantive comparison share (0–100%)", size=13.2, weight="bold", fill=SUB)
+    add_text(parts, x_dir, 73, "Direct", size=13.2, weight="bold", fill=SUB)
+    add_text(parts, x_aln, 73, "Direct+Part.", size=13.2, weight="bold", fill=SUB)
+    add_line(parts, 18, 82, 732, 82, stroke=INK, width=1.2)
 
     roles_by_key = {r["key"]: r for r in data["roles"]}
     groups = data["groups"]
@@ -170,8 +184,8 @@ def build_fig1(data: dict) -> str:
 
     def draw_row(ry: float, label: str, counts: dict, subst: int, bold: bool) -> None:
         wt = "bold" if bold else "normal"
-        add_text(parts, x_role, ry + 14, label, size=12, weight=wt, fill=INK)
-        add_text(parts, x_sub, ry + 14, str(subst), size=12, weight=wt, fill=INK, anchor="end")
+        add_text(parts, x_role, ry + 14.5, label, size=13.5, weight=wt, fill=INK)
+        add_text(parts, x_sub, ry + 14.5, str(subst), size=13.5, weight=wt, fill=INK, anchor="end")
 
         add_rect(parts, bar_x, ry + 1, bar_w, bar_h, fill=TRACK, stroke="#475569", stroke_w=0.9)
         seg_defs = [
@@ -192,12 +206,13 @@ def build_fig1(data: dict) -> str:
 
         d_n = counts["direct"]
         a_n = counts["direct"] + counts["partial_p1"] + counts["partial_p2"]
-        add_text(parts, x_dir, ry + 14, f"{100.0 * d_n / subst:.1f}% ({d_n})", size=12, weight="bold" if d_n > 0 else "normal", fill=INK)
-        add_text(parts, x_aln, ry + 14, f"{100.0 * a_n / subst:.1f}% ({a_n})", size=12, weight="bold" if bold else "normal", fill=INK)
+        add_text(parts, x_dir, ry + 14.5, f"{100.0 * d_n / subst:.1f}% ({d_n})", size=13.5, weight="bold" if d_n > 0 else "normal", fill=INK)
+        add_text(parts, x_aln, ry + 14.5, f"{100.0 * a_n / subst:.1f}% ({a_n})", size=13.5, weight="bold" if bold else "normal", fill=INK)
 
-    y_top = 78.0
+    y_top = 91.0
+    row_step = 30.5
     y = y_top
-    y_bot = y_top + 5 * 29.0 + 10.0 + 3 * 29.0 - 5.0
+    y_bot = y_top + 5 * row_step + 10.5 + 3 * row_step - 9.5
     for tick in (25, 50, 75):
         tx = bar_x + bar_w * (tick / 100.0)
         add_line(parts, tx, y_top, tx, y_bot, stroke="#94A3B8", width=0.8)
@@ -212,22 +227,22 @@ def build_fig1(data: dict) -> str:
             "not_assessed": r_obj["correspondence"]["not_assessed"],
         }
         draw_row(y, lbl, c_dict, r_obj["substantive_comparisons"], is_b)
-        y += 29.0
+        y += row_step
 
-    add_line(parts, 20, y + 2, 800, y + 2, stroke="#475569", width=1.1)
-    y += 10.0
+    add_line(parts, 18, y + 0.5, 732, y + 0.5, stroke="#475569", width=1.1)
+    y += 10.5
     for lbl, g_obj, is_b in summary_rows:
         draw_row(y, lbl, g_obj, g_obj["comparisons_substantive"], is_b)
-        y += 29.0
+        y += row_step
 
-    y_ax = y + 2.0
-    add_line(parts, bar_x, y_ax, bar_x + bar_w, y_ax, stroke=INK, width=1.2)
+    y_ax = y - 1.5
+    add_line(parts, bar_x, y_ax, bar_x + bar_w, y_ax, stroke=INK, width=1.15)
     for tick in (0, 25, 50, 75, 100):
         tx = bar_x + bar_w * (tick / 100.0)
         add_line(parts, tx, y_ax, tx, y_ax + 5, stroke=INK, width=1.1)
-        add_text(parts, tx, y_ax + 19, f"{tick}%", size=12, fill=SUB, anchor="middle")
-    add_text(parts, bar_x + bar_w / 2, y_ax + 37, "Share of substantive comparisons (%)", size=12, fill=SUB, anchor="middle")
-    add_text(parts, 20, y_ax + 60, "*Excludes 20 sole-reliance authority reservations and 7 bare-licensure clauses (146 total CMDE clauses).", size=12, style="italic", fill=SUB)
+        add_text(parts, tx, y_ax + 20, f"{tick}%", size=12.8, fill=SUB, anchor="middle")
+    add_text(parts, bar_x + bar_w / 2, y_ax + 40, "Share of substantive comparisons (%)", size=12.8, fill=SUB, anchor="middle")
+    add_text(parts, 18, y_ax + 63, f"*Excludes 20 sole-reliance authority reservations and 7 bare-licensure clauses ({data['totals']['conditions']} total CMDE clauses).", size=12.4, style="italic", fill=SUB)
 
     parts.append("</svg>")
     return "\n".join(parts) + "\n"

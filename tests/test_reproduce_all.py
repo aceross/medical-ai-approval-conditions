@@ -50,14 +50,14 @@ class ReproduceAllTests(unittest.TestCase):
             report = json.loads((out_dir / "reproduction-report.json").read_text(encoding="utf-8"))
             cmde = report["cmde_primary"]
             self.assertEqual(cmde["cmde_reviews_n"], 31)
-            self.assertEqual(cmde["clauses_total"], 146)
-            self.assertEqual(cmde["clauses_assessable"], 119)
-            self.assertEqual(cmde["comparisons_substantive"], 134)
-            self.assertEqual(cmde["groups"]["total"]["aligned"], 48)
-            self.assertEqual(cmde["groups"]["core_assistance"]["aligned"], 30)
-            self.assertEqual(cmde["groups"]["all_non_core"]["aligned"], 18)
-            self.assertEqual(cmde["exploratory_explicit_risk_reliance"]["clause_aligned"], 4)
-            self.assertEqual(cmde["evidence_kind_matrix"]["grand_total"], 161)
+            self.assertEqual(cmde["clauses_total"], 142)
+            self.assertEqual(cmde["clauses_assessable"], 115)
+            self.assertEqual(cmde["comparisons_substantive"], 130)
+            self.assertEqual(cmde["groups"]["total"]["aligned"], 41)
+            self.assertEqual(cmde["groups"]["core_assistance"]["aligned"], 28)
+            self.assertEqual(cmde["groups"]["all_non_core"]["aligned"], 13)
+            self.assertEqual(cmde["exploratory_explicit_risk_reliance"]["clause_aligned"], 3)
+            self.assertEqual(cmde["evidence_kind_matrix"]["grand_total"], 157)
 
             # Verify every table parses cleanly with DictReader
             for name in EXPECTED_TABLES:
@@ -67,13 +67,13 @@ class ReproduceAllTests(unittest.TestCase):
                 for row in rows:
                     self.assertNotIn(None, row, f"Extra columns in {name}")
 
-            # Verify Panel 6A pure-CMDE clause totals match the 146-clause primary dataset
+            # Verify Panel 6A pure-CMDE clause totals match the 142-clause primary dataset
             with (out_dir / "tables/supp-table6a-cohort35-register.csv").open(encoding="utf-8", newline="") as handle:
                 reg_rows = list(csv.DictReader(handle))
             cmde_clause_sum = sum(
                 int(r["regulatory_conditions"]) for r in reg_rows if r["cmde_review_published"] == "True"
             )
-            self.assertEqual(cmde_clause_sum, 146)
+            self.assertEqual(cmde_clause_sum, 142)
             r14 = next(r for r in reg_rows if r["case_id"] == "R14")
             self.assertEqual(r14["regulatory_conditions"], "3")
 
@@ -83,7 +83,7 @@ class ReproduceAllTests(unittest.TestCase):
             reader = csv.DictReader(handle)
             self.assertEqual(len(reader.fieldnames or []), 8)
             rows = list(reader)
-        self.assertEqual(len(rows), 240)
+        self.assertEqual(len(rows), 241)
         seen_ids: set[str] = set()
         for row in rows:
             self.assertNotIn(None, row)

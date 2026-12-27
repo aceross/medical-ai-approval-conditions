@@ -56,7 +56,7 @@ BARE_LICENSURE_CLAUSE_IDS = frozenset({
 })
 
 STANDALONE_P1_IDS = frozenset({
-    "R02-E06", "R05-E02", "P02-E02", "P05-E02",
+    "R05-E02", "P02-E02", "P05-E02",
     "P06-E02", "P07-E02", "P08-E02", "P10-E02", "P12-E02",
 })
 
@@ -579,6 +579,7 @@ def compute_cmde_and_sensitivity(data_dir: Path) -> dict[str, Any]:
     incl_t = _tally_comparisons(incl_evids)
 
     # Row 4: Prespecified 147-clause baseline reconstructed from prespecified_correspondence
+    # Add back the 4 coalesced Stage 1 colonoscopy sub-clauses (R06-C03, R08-C04, R09-C03, R11-C03; all partial)
     prespec_c = [c for c in conds if c["cmde_review_published"] == "True" and c["source_scope"] != "research_workflow"]
     prespec_cids = {c["reader_condition_id"] for c in prespec_c}
     prespec_e = [
@@ -587,6 +588,19 @@ def compute_cmde_and_sensitivity(data_dir: Path) -> dict[str, Any]:
         if e["reader_condition_id"] in prespec_cids
     ]
     prespec_t = _tally_comparisons(prespec_e)
+    prespec_clauses_n = len(prespec_c) + 4
+    prespec_subst_n = len(prespec_e) - prespec_t["not_applicable"] + 4
+    prespec_partial_n = prespec_t["partial"] + 4
+
+    # Sensitivity rows: S71-supplemented quantitative floor & 146-clause colonoscopy split
+    s71_e = [
+        {**e, "correspondence": "partial"}
+        if (e["reader_comparison_id"] in ("R02-E01", "R02-E06") and e.get("external_corroboration", "").strip())
+        else e
+        for e in cmde_evids
+    ]
+    s71_t = _tally_comparisons(s71_e)
+    split146_e_n = len(cmde_evids) - _tally_comparisons(cmde_evids)["not_applicable"] + 4
 
     # Row 5: Full cohort 35 (31 pure-CMDE + 4 scope-only)
     fc_c = [
@@ -647,7 +661,9 @@ def compute_cmde_and_sensitivity(data_dir: Path) -> dict[str, Any]:
         _sens_row("Primary pure-CMDE dataset (31 official PDFs)", 31, len(cmde_conds), prim_subst, prim_t["direct"], prim_t["partial"], prim_t["different_proposition"], prim_t["insufficient_information"], prim_t["not_assessed"], prim_t["not_applicable"]),
         _sens_row("Inclusive competence boundary (retain 7 bare-licensure clauses)", 31, len(cmde_conds), len(incl_evids) - incl_t["not_applicable"], incl_t["direct"], incl_t["partial"], incl_t["different_proposition"], incl_t["insufficient_information"], incl_t["not_assessed"], incl_t["not_applicable"]),
         _sens_row("All raw comparisons in denominator (no exclusions)", 31, len(cmde_conds), len(cmde_evids), prim_t["direct"], prim_t["partial"], prim_t["different_proposition"], prim_t["insufficient_information"], prim_t["not_assessed"], prim_t["not_applicable"]),
-        _sens_row("Prespecified 147-clause baseline", 31, len(prespec_c), len(prespec_e) - prespec_t["not_applicable"], prespec_t["direct"], prespec_t["partial"], prespec_t["different_proposition"], prespec_t["insufficient_information"], prespec_t["not_assessed"], prespec_t["not_applicable"]),
+        _sens_row("Issuer-supplemented quantitative floor (+ Airdoc HKEX S71)", 31, len(cmde_conds), len(s71_e) - s71_t["not_applicable"], s71_t["direct"], s71_t["partial"], s71_t["different_proposition"], s71_t["insufficient_information"], s71_t["not_assessed"], s71_t["not_applicable"]),
+        _sens_row("Sub-sentence colonoscopy split + qualitative floor (146-clause specification)", 31, len(cmde_conds) + 4, split146_e_n, prim_t["direct"], prim_t["partial"] + 7, prim_t["different_proposition"], prim_t["insufficient_information"] - 3, prim_t["not_assessed"], prim_t["not_applicable"]),
+        _sens_row("Prespecified 147-clause baseline", 31, prespec_clauses_n, prespec_subst_n, prespec_t["direct"], prespec_partial_n, prespec_t["different_proposition"], prespec_t["insufficient_information"], prespec_t["not_assessed"], prespec_t["not_applicable"]),
         _sens_row("Full cohort (31 pure-CMDE + 4 scope-only)", 35, len(fc_c), len(fc_e) - fc_t["not_applicable"], fc_t["direct"], fc_t["partial"], fc_t["different_proposition"], fc_t["insufficient_information"], fc_t["not_assessed"], fc_t["not_applicable"]),
         _sens_row("Dual-coded CMDE reviews, Stages 1-3", d25_k, d25_c, sum(d25_t[x] for x in ("direct", "partial", "different_proposition", "insufficient_information", "not_assessed")), d25_t["direct"], d25_t["partial"], d25_t["different_proposition"], d25_t["insufficient_information"], d25_t["not_assessed"], d25_t["not_applicable"]),
         _sens_row("Pre-calibration CMDE reviews, Stages 1-2", p19_k, p19_c, sum(p19_t[x] for x in ("direct", "partial", "different_proposition", "insufficient_information", "not_assessed")), p19_t["direct"], p19_t["partial"], p19_t["different_proposition"], p19_t["insufficient_information"], p19_t["not_assessed"], p19_t["not_applicable"]),
@@ -877,6 +893,30 @@ def compute_reliability(data_dir: Path) -> dict[str, Any]:
         st3["k_nominal"] = 3
         field_stats["correspondence_3way"] = st3
 
+        # Assessable-only subsets (excluding pairs where either reader coded not_applicable)
+        assess_pairs = [
+            (r["a_correspondence"], r["b_correspondence"])
+            for r in matched
+            if r.get("a_correspondence") and r.get("b_correspondence")
+            and r["a_correspondence"] != "not_applicable"
+            and r["b_correspondence"] != "not_applicable"
+        ]
+        p_bin = [
+            ("aligned" if a in ("direct", "partial") else "unaligned", "aligned" if b in ("direct", "partial") else "unaligned")
+            for a, b in assess_pairs
+        ]
+        st_bin = _stat(p_bin, k_nominal=2)
+        st_bin["k_nominal"] = 2
+        field_stats["correspondence_assessable_binary"] = st_bin
+
+        p_3lvl = [
+            (a if a in ("direct", "partial") else "unaligned", b if b in ("direct", "partial") else "unaligned")
+            for a, b in assess_pairs
+        ]
+        st_3lvl = _stat(p_3lvl, k_nominal=3)
+        st_3lvl["k_nominal"] = 3
+        field_stats["correspondence_assessable_3level"] = st_3lvl
+
         # Raw pre-reconciliation non-NA substantiation
         a_subst = [r["a_correspondence"] for r in all_rows if r.get("a_condition_id") and r.get("a_correspondence") and r["a_correspondence"] != "not_applicable"]
         b_subst = [r["b_correspondence"] for r in all_rows if r.get("b_condition_id") and r.get("b_correspondence") and r["b_correspondence"] != "not_applicable"]
@@ -936,6 +976,11 @@ def build_figure_data(frame: dict[str, Any], cmde: dict[str, Any]) -> dict[str, 
             "cat21_total": frame["category_21_total"],
             "cat21_excluded": frame["category_21_excluded"],
             "cat21_clinical_scope": frame["category_21_clinical_scope"],
+            "all_cmde_2021_2025": 26,
+            "corroborated_ai_cmde_2021_2025": y_rest_cmde,
+            "cat21_2021_2025_total": y_rest_tot,
+            "all_cmde_2021_2025_pct": pct(26, y_rest_tot),
+            "corroborated_ai_cmde_2021_2025_pct": pct(y_rest_cmde, y_rest_tot),
             "hardware_screened": raw["hardware_screened"],
             "cat22_added": raw["cat22_added"],
             "cohort_total": len(cmde["register_35"]),

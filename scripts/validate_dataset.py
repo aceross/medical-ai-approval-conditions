@@ -133,9 +133,11 @@ EXPECTED_HEADERS = {
         "reported_outcome", "correspondence", "rationale", "information_limit",
         "partition", "coding_stage", "cmde_review_published", "era", "applicant",
         "is_regulatory_condition", "prespecified_correspondence",
+        "external_corroboration",
     ),
     "cohort-35-documents.csv": (
         "document_id", "case_id", "source_id", "document_role",
+        "review_number", "url", "access_date",
     ),
     "proposition-agreement-crosswalk.csv": (
         "stage", "case_id", "match_status", "a_condition_id", "b_condition_id",
