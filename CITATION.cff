@@ -5,8 +5,10 @@ type: software
 authors:
   - family-names: Ceross
     given-names: Aaron
+    orcid: "https://orcid.org/0000-0001-8863-6772"
   - family-names: Han
     given-names: Yu
+    orcid: "https://orcid.org/0000-0002-0527-636X"
 date-released: "2026-12-26"
 repository-code: "https://github.com/aceross/medical-ai-approval-conditions"
 url: "https://github.com/aceross/medical-ai-approval-conditions"
@@ -17,6 +19,8 @@ preferred-citation:
   authors:
     - family-names: Ceross
       given-names: Aaron
+      orcid: "https://orcid.org/0000-0001-8863-6772"
     - family-names: Han
       given-names: Yu
+      orcid: "https://orcid.org/0000-0002-0527-636X"
   year: 2026

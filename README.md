@@ -25,7 +25,7 @@ Pass `--no-png` to `scripts/reproduce_all.py` to generate SVG figures only. Gene
 
 - `data/derived/` — 11 sanitized analytical CSV/JSON files (see [data/README.md](data/README.md) for row counts, keys, and controlled vocabularies).
 - `data/source-manifest.csv` — Bibliographic register of 241 primary regulatory, judicial, and documentary sources.
-- `supplement/online-supplement.md` — UTF-8 Markdown online supplementary material accompanying the paper (Tables 1–7 and Figure S1 link).
+- `supplement/online-supplement.md` — UTF-8 Markdown online supplementary material accompanying the paper (Tables 1–7 and embedded vector Figure S1).
 - `scripts/`
   - `reproduce_all.py` — Validates inputs, runs assertions, writes all CSV/JSON tables, and renders Figures 1 and S1.
   - `compute_metrics.py` — Computes frame counts, role distributions, sensitivity checks, era comparisons, and inter-reader κ / Gwet's AC1.
@@ -54,4 +54,4 @@ Pass `--no-png` to `scripts/reproduce_all.py` to generate SVG figures only. Gene
 
 ## Licence and Citation
 
-Dual-licensed: **MIT** for code (`scripts/`, `tests/`) and **CC BY 4.0** for derived data and generated figures (`data/`, `outputs/`). See [LICENSE](LICENSE) and [CITATION.cff](CITATION.cff). Verbatim Chinese regulatory excerpts in `cohort-35-conditions.csv` originate from public NMPA/CMDE documents and remain attributed to their issuing authorities.
+Dual-licensed: **MIT** for code (`scripts/`, `tests/`) and **CC BY 4.0** for derived data and generated figures (`data/`, `supplement/`, `outputs/`). See [LICENSE](LICENSE) and [CITATION.cff](CITATION.cff). Verbatim Chinese regulatory excerpts in `cohort-35-conditions.csv` originate from public NMPA/CMDE documents and remain attributed to their issuing authorities.

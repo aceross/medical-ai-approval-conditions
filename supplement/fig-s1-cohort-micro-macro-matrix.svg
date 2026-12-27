@@ -1,0 +1,689 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="916" viewBox="0 0 900 916">
+  <rect x="0" y="0" width="900" height="916" fill="#FFFFFF"/>
+  <defs>
+    <pattern id="partialHatch" patternUnits="userSpaceOnUse" width="5" height="5" patternTransform="rotate(45)">
+      <rect width="5" height="5" fill="#88CCEE"/>
+      <line x1="0" y1="0" x2="0" y2="5" stroke="#332288" stroke-width="1.25"/>
+    </pattern>
+  </defs>
+  <rect x="20.0" y="12.0" width="20.0" height="15.0" rx="2.5" fill="#332288" stroke="none" stroke-width="0.0"/>
+  <text x="30.0" y="23.2" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.2" font-weight="bold" font-style="normal" fill="#FFFFFF" text-anchor="middle">D</text>
+  <text x="45.0" y="23.5" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="11.0" font-weight="normal" font-style="normal" fill="#111827" text-anchor="start">Direct</text>
+  <rect x="98.0" y="12.0" width="20.0" height="15.0" rx="2.5" fill="#88CCEE" stroke="#004488" stroke-width="0.8"/>
+  <text x="108.0" y="23.2" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.2" font-weight="bold" font-style="normal" fill="#111827" text-anchor="middle">P</text>
+  <text x="123.0" y="23.5" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="11.0" font-weight="normal" font-style="normal" fill="#111827" text-anchor="start">Partial</text>
+  <rect x="180.0" y="12.0" width="20.0" height="15.0" rx="2.5" fill="#DDCC77" stroke="#997700" stroke-width="0.8"/>
+  <text x="190.0" y="23.2" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.2" font-weight="bold" font-style="normal" fill="#111827" text-anchor="middle">≠</text>
+  <text x="205.0" y="23.5" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="11.0" font-weight="normal" font-style="normal" fill="#111827" text-anchor="start">Diff. proposition</text>
+  <rect x="318.0" y="12.0" width="20.0" height="15.0" rx="2.5" fill="#DDDDDD" stroke="#666666" stroke-width="0.7"/>
+  <text x="328.0" y="23.2" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.2" font-weight="bold" font-style="normal" fill="#111827" text-anchor="middle">I</text>
+  <text x="343.0" y="23.5" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="11.0" font-weight="normal" font-style="normal" fill="#111827" text-anchor="start">Insuff. info</text>
+  <rect x="424.0" y="12.0" width="20.0" height="15.0" rx="2.5" fill="#FFFFFF" stroke="#222222" stroke-width="1.2"/>
+  <text x="434.0" y="23.2" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.2" font-weight="bold" font-style="normal" fill="#222222" text-anchor="middle">U</text>
+  <text x="449.0" y="23.5" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="11.0" font-weight="normal" font-style="normal" fill="#111827" text-anchor="start">Not assessed</text>
+  <rect x="542.0" y="12.0" width="20.0" height="15.0" rx="2.5" fill="#F7F7F7" stroke="#BBBBBB" stroke-width="0.8"/>
+  <text x="552.0" y="23.2" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="9.4" font-weight="bold" font-style="normal" fill="#555555" text-anchor="middle">NA</text>
+  <text x="567.0" y="23.5" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="11.0" font-weight="normal" font-style="normal" fill="#111827" text-anchor="start">Non-empirical norm</text>
+  <text x="20.0" y="44.0" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.5" font-weight="normal" font-style="normal" fill="#374151" text-anchor="start">·  Role absent</text>
+  <text x="134.0" y="44.0" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.5" font-weight="normal" font-style="normal" fill="#374151" text-anchor="start">†  United Imaging (n = 6)</text>
+  <rect x="326.0" y="34.0" width="14.0" height="11.0" rx="0" fill="#332288" stroke="none" stroke-width="0.0"/>
+  <text x="345.0" y="44.0" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.5" font-weight="normal" font-style="normal" fill="#374151" text-anchor="start">Direct</text>
+  <rect x="404.0" y="34.0" width="14.0" height="11.0" rx="0" fill="url(#partialHatch)" stroke="#332288" stroke-width="0.6"/>
+  <text x="423.0" y="44.0" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.5" font-weight="normal" font-style="normal" fill="#374151" text-anchor="start">Partial share in aligned bar</text>
+  <line x1="20.0" y1="54.0" x2="880.0" y2="54.0" stroke="#CBD5E1" stroke-width="0.8"/>
+  <text x="506.0" y="67.0" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="9.6" font-weight="normal" font-style="italic" fill="#374151" text-anchor="middle">Best role match (condition level)</text>
+  <text x="678.0" y="67.0" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="9.6" font-weight="normal" font-style="italic" fill="#374151" text-anchor="middle">Comps.</text>
+  <text x="20.0" y="82.0" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.8" font-weight="bold" font-style="normal" fill="#374151" text-anchor="start">Date</text>
+  <text x="78.0" y="82.0" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.8" font-weight="bold" font-style="normal" fill="#374151" text-anchor="start">Approved model</text>
+  <text x="236.0" y="82.0" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.8" font-weight="bold" font-style="normal" fill="#374151" text-anchor="start">Clinical task</text>
+  <text x="418.0" y="82.0" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.5" font-weight="bold" font-style="normal" fill="#374151" text-anchor="middle">Input</text>
+  <text x="462.0" y="82.0" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.5" font-weight="bold" font-style="normal" fill="#374151" text-anchor="middle">Assist.</text>
+  <text x="506.0" y="82.0" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.5" font-weight="bold" font-style="normal" fill="#374151" text-anchor="middle">Verif.</text>
+  <text x="550.0" y="82.0" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.5" font-weight="bold" font-style="normal" fill="#374151" text-anchor="middle">Decis.</text>
+  <text x="594.0" y="82.0" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.5" font-weight="bold" font-style="normal" fill="#374151" text-anchor="middle">Comp.</text>
+  <text x="678.0" y="82.0" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.8" font-weight="bold" font-style="normal" fill="#374151" text-anchor="middle">Aligned</text>
+  <text x="740.0" y="82.0" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.8" font-weight="bold" font-style="normal" fill="#374151" text-anchor="start">Warnings</text>
+  <text x="880.0" y="82.0" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.8" font-weight="bold" font-style="normal" fill="#374151" text-anchor="end">Post-mkt</text>
+  <line x1="20.0" y1="89.0" x2="880.0" y2="89.0" stroke="#111827" stroke-width="0.9"/>
+  <text x="20.0" y="109.0" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="11.2" font-weight="bold" font-style="normal" fill="#004488" text-anchor="start">2020–2021 APPROVALS (n = 6 CMDE-reviewed)</text>
+  <text x="20.0" y="129.8" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.5" font-weight="normal" font-style="normal" fill="#374151" text-anchor="start">2020-01</text>
+  <text x="78.0" y="129.8" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.7" font-weight="bold" font-style="normal" fill="#111827" text-anchor="start">DEEPVESSEL FFR</text>
+  <text x="236.0" y="129.8" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.5" font-weight="normal" font-style="normal" fill="#374151" text-anchor="start">Coronary CT-FFR</text>
+  <rect x="405.5" y="118.5" width="25.0" height="14.6" rx="2.5" fill="#DDDDDD" stroke="#666666" stroke-width="0.7"/>
+  <text x="418.0" y="129.4" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.2" font-weight="bold" font-style="normal" fill="#111827" text-anchor="middle">I</text>
+  <rect x="449.5" y="118.5" width="25.0" height="14.6" rx="2.5" fill="#DDDDDD" stroke="#666666" stroke-width="0.7"/>
+  <text x="462.0" y="129.4" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.2" font-weight="bold" font-style="normal" fill="#111827" text-anchor="middle">I</text>
+  <rect x="493.5" y="118.5" width="25.0" height="14.6" rx="2.5" fill="#FFFFFF" stroke="#222222" stroke-width="1.2"/>
+  <text x="506.0" y="129.4" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.2" font-weight="bold" font-style="normal" fill="#222222" text-anchor="middle">U</text>
+  <rect x="537.5" y="118.5" width="25.0" height="14.6" rx="2.5" fill="#FFFFFF" stroke="#222222" stroke-width="1.2"/>
+  <text x="550.0" y="129.4" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.2" font-weight="bold" font-style="normal" fill="#222222" text-anchor="middle">U</text>
+  <rect x="581.5" y="118.5" width="25.0" height="14.6" rx="2.5" fill="#FFFFFF" stroke="#222222" stroke-width="1.2"/>
+  <text x="594.0" y="129.4" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.2" font-weight="bold" font-style="normal" fill="#222222" text-anchor="middle">U</text>
+  <text x="656.0" y="129.8" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.5" font-weight="normal" font-style="normal" fill="#111827" text-anchor="end">0/8</text>
+  <rect x="664.0" y="119.8" width="58.0" height="12.0" rx="0" fill="#E6ECF2" stroke="none" stroke-width="0.0"/>
+  <line x1="664.0" y1="119.8" x2="664.0" y2="131.8" stroke="#111827" stroke-width="0.7"/>
+  <line x1="722.0" y1="119.8" x2="722.0" y2="131.8" stroke="#64748B" stroke-width="0.7"/>
+  <text x="740.0" y="129.8" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.4" font-weight="bold" font-style="normal" fill="#004488" text-anchor="start">Enumerated</text>
+  <text x="880.0" y="129.8" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.4" font-weight="bold" font-style="normal" fill="#004488" text-anchor="end">Specific</text>
+  <rect x="20.0" y="136.6" width="860.0" height="21.6" rx="0" fill="#F8FAFC" stroke="none" stroke-width="0.0"/>
+  <text x="20.0" y="151.4" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.5" font-weight="normal" font-style="normal" fill="#374151" text-anchor="start">2020-08</text>
+  <text x="78.0" y="151.4" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.7" font-weight="bold" font-style="normal" fill="#111827" text-anchor="start">Airdoc-AIFUNDUS</text>
+  <text x="236.0" y="151.4" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.5" font-weight="normal" font-style="normal" fill="#374151" text-anchor="start">Diabetic retinopathy</text>
+  <rect x="405.5" y="140.1" width="25.0" height="14.6" rx="2.5" fill="#DDDDDD" stroke="#666666" stroke-width="0.7"/>
+  <text x="418.0" y="151.0" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.2" font-weight="bold" font-style="normal" fill="#111827" text-anchor="middle">I</text>
+  <rect x="449.5" y="140.1" width="25.0" height="14.6" rx="2.5" fill="#DDDDDD" stroke="#666666" stroke-width="0.7"/>
+  <text x="462.0" y="151.0" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.2" font-weight="bold" font-style="normal" fill="#111827" text-anchor="middle">I</text>
+  <rect x="493.5" y="140.1" width="25.0" height="14.6" rx="2.5" fill="#FFFFFF" stroke="#222222" stroke-width="1.2"/>
+  <text x="506.0" y="151.0" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.2" font-weight="bold" font-style="normal" fill="#222222" text-anchor="middle">U</text>
+  <rect x="537.5" y="140.1" width="25.0" height="14.6" rx="2.5" fill="#FFFFFF" stroke="#222222" stroke-width="1.2"/>
+  <text x="550.0" y="151.0" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.2" font-weight="bold" font-style="normal" fill="#222222" text-anchor="middle">U</text>
+  <rect x="581.5" y="140.1" width="25.0" height="14.6" rx="2.5" fill="#DDDDDD" stroke="#666666" stroke-width="0.7"/>
+  <text x="594.0" y="151.0" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.2" font-weight="bold" font-style="normal" fill="#111827" text-anchor="middle">I</text>
+  <text x="656.0" y="151.4" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.5" font-weight="normal" font-style="normal" fill="#111827" text-anchor="end">0/12</text>
+  <rect x="664.0" y="141.4" width="58.0" height="12.0" rx="0" fill="#E6ECF2" stroke="none" stroke-width="0.0"/>
+  <line x1="664.0" y1="141.4" x2="664.0" y2="153.4" stroke="#111827" stroke-width="0.7"/>
+  <line x1="722.0" y1="141.4" x2="722.0" y2="153.4" stroke="#64748B" stroke-width="0.7"/>
+  <text x="740.0" y="151.4" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.4" font-weight="bold" font-style="normal" fill="#004488" text-anchor="start">Enumerated</text>
+  <text x="880.0" y="151.4" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.4" font-weight="bold" font-style="normal" fill="#004488" text-anchor="end">Specific</text>
+  <text x="20.0" y="173.0" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.5" font-weight="normal" font-style="normal" fill="#374151" text-anchor="start">2020-08</text>
+  <text x="78.0" y="173.0" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.7" font-weight="bold" font-style="normal" fill="#111827" text-anchor="start">AIDRscreening</text>
+  <text x="236.0" y="173.0" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.5" font-weight="normal" font-style="normal" fill="#374151" text-anchor="start">Diabetic retinopathy</text>
+  <rect x="405.5" y="161.7" width="25.0" height="14.6" rx="2.5" fill="#DDDDDD" stroke="#666666" stroke-width="0.7"/>
+  <text x="418.0" y="172.6" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.2" font-weight="bold" font-style="normal" fill="#111827" text-anchor="middle">I</text>
+  <rect x="449.5" y="161.7" width="25.0" height="14.6" rx="2.5" fill="#DDDDDD" stroke="#666666" stroke-width="0.7"/>
+  <text x="462.0" y="172.6" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.2" font-weight="bold" font-style="normal" fill="#111827" text-anchor="middle">I</text>
+  <rect x="493.5" y="161.7" width="25.0" height="14.6" rx="2.5" fill="#FFFFFF" stroke="#222222" stroke-width="1.2"/>
+  <text x="506.0" y="172.6" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.2" font-weight="bold" font-style="normal" fill="#222222" text-anchor="middle">U</text>
+  <rect x="537.5" y="161.7" width="25.0" height="14.6" rx="2.5" fill="#FFFFFF" stroke="#222222" stroke-width="1.2"/>
+  <text x="550.0" y="172.6" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.2" font-weight="bold" font-style="normal" fill="#222222" text-anchor="middle">U</text>
+  <rect x="581.5" y="161.7" width="25.0" height="14.6" rx="2.5" fill="#DDDDDD" stroke="#666666" stroke-width="0.7"/>
+  <text x="594.0" y="172.6" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.2" font-weight="bold" font-style="normal" fill="#111827" text-anchor="middle">I</text>
+  <text x="656.0" y="173.0" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.5" font-weight="normal" font-style="normal" fill="#111827" text-anchor="end">0/14</text>
+  <rect x="664.0" y="163.0" width="58.0" height="12.0" rx="0" fill="#E6ECF2" stroke="none" stroke-width="0.0"/>
+  <line x1="664.0" y1="163.0" x2="664.0" y2="175.0" stroke="#111827" stroke-width="0.7"/>
+  <line x1="722.0" y1="163.0" x2="722.0" y2="175.0" stroke="#64748B" stroke-width="0.7"/>
+  <text x="740.0" y="173.0" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.4" font-weight="bold" font-style="normal" fill="#004488" text-anchor="start">Enumerated</text>
+  <text x="880.0" y="173.0" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.4" font-weight="normal" font-style="normal" fill="#6B7280" text-anchor="end">—</text>
+  <rect x="20.0" y="179.8" width="860.0" height="21.6" rx="0" fill="#F8FAFC" stroke="none" stroke-width="0.0"/>
+  <text x="20.0" y="194.6" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.5" font-weight="normal" font-style="normal" fill="#374151" text-anchor="start">2020-11</text>
+  <text x="78.0" y="194.6" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.7" font-weight="bold" font-style="normal" fill="#111827" text-anchor="start">CoronaryDoc</text>
+  <text x="236.0" y="194.6" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.5" font-weight="normal" font-style="normal" fill="#374151" text-anchor="start">Coronary CTA stenosis</text>
+  <rect x="405.5" y="183.3" width="25.0" height="14.6" rx="2.5" fill="#DDDDDD" stroke="#666666" stroke-width="0.7"/>
+  <text x="418.0" y="194.2" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.2" font-weight="bold" font-style="normal" fill="#111827" text-anchor="middle">I</text>
+  <rect x="449.5" y="183.3" width="25.0" height="14.6" rx="2.5" fill="#DDDDDD" stroke="#666666" stroke-width="0.7"/>
+  <text x="462.0" y="194.2" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.2" font-weight="bold" font-style="normal" fill="#111827" text-anchor="middle">I</text>
+  <text x="506.0" y="194.6" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="12.5" font-weight="normal" font-style="normal" fill="#6B7280" text-anchor="middle">·</text>
+  <rect x="537.5" y="183.3" width="25.0" height="14.6" rx="2.5" fill="#F7F7F7" stroke="#BBBBBB" stroke-width="0.8"/>
+  <text x="550.0" y="194.2" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="9.2" font-weight="normal" font-style="normal" fill="#555555" text-anchor="middle">NA</text>
+  <rect x="581.5" y="183.3" width="25.0" height="14.6" rx="2.5" fill="#DDCC77" stroke="#997700" stroke-width="0.8"/>
+  <text x="594.0" y="194.2" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.2" font-weight="bold" font-style="normal" fill="#111827" text-anchor="middle">≠</text>
+  <text x="656.0" y="194.6" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.5" font-weight="normal" font-style="normal" fill="#111827" text-anchor="end">0/3</text>
+  <rect x="664.0" y="184.6" width="58.0" height="12.0" rx="0" fill="#E6ECF2" stroke="none" stroke-width="0.0"/>
+  <line x1="664.0" y1="184.6" x2="664.0" y2="196.6" stroke="#111827" stroke-width="0.7"/>
+  <line x1="722.0" y1="184.6" x2="722.0" y2="196.6" stroke="#64748B" stroke-width="0.7"/>
+  <text x="740.0" y="194.6" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.4" font-weight="bold" font-style="normal" fill="#004488" text-anchor="start">Enumerated</text>
+  <text x="880.0" y="194.6" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.4" font-weight="normal" font-style="normal" fill="#332288" text-anchor="end">General</text>
+  <text x="20.0" y="216.2" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.5" font-weight="normal" font-style="normal" fill="#374151" text-anchor="start">2020-12</text>
+  <text x="78.0" y="216.2" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.7" font-weight="bold" font-style="normal" fill="#111827" text-anchor="start">MIDS-PNAS</text>
+  <text x="236.0" y="216.2" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.5" font-weight="normal" font-style="normal" fill="#374151" text-anchor="start">Chest CT lung nodule</text>
+  <text x="418.0" y="216.2" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="12.5" font-weight="normal" font-style="normal" fill="#6B7280" text-anchor="middle">·</text>
+  <rect x="449.5" y="204.9" width="25.0" height="14.6" rx="2.5" fill="#DDDDDD" stroke="#666666" stroke-width="0.7"/>
+  <text x="462.0" y="215.8" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.2" font-weight="bold" font-style="normal" fill="#111827" text-anchor="middle">I</text>
+  <rect x="493.5" y="204.9" width="25.0" height="14.6" rx="2.5" fill="#FFFFFF" stroke="#222222" stroke-width="1.2"/>
+  <text x="506.0" y="215.8" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.2" font-weight="bold" font-style="normal" fill="#222222" text-anchor="middle">U</text>
+  <rect x="537.5" y="204.9" width="25.0" height="14.6" rx="2.5" fill="#DDDDDD" stroke="#666666" stroke-width="0.7"/>
+  <text x="550.0" y="215.8" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.2" font-weight="bold" font-style="normal" fill="#111827" text-anchor="middle">I</text>
+  <rect x="581.5" y="204.9" width="25.0" height="14.6" rx="2.5" fill="#DDDDDD" stroke="#666666" stroke-width="0.7"/>
+  <text x="594.0" y="215.8" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.2" font-weight="bold" font-style="normal" fill="#111827" text-anchor="middle">I</text>
+  <text x="656.0" y="216.2" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.5" font-weight="normal" font-style="normal" fill="#111827" text-anchor="end">0/4</text>
+  <rect x="664.0" y="206.2" width="58.0" height="12.0" rx="0" fill="#E6ECF2" stroke="none" stroke-width="0.0"/>
+  <line x1="664.0" y1="206.2" x2="664.0" y2="218.2" stroke="#111827" stroke-width="0.7"/>
+  <line x1="722.0" y1="206.2" x2="722.0" y2="218.2" stroke="#64748B" stroke-width="0.7"/>
+  <text x="740.0" y="216.2" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.4" font-weight="normal" font-style="italic" fill="#332288" text-anchor="start">Risk prose</text>
+  <text x="880.0" y="216.2" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.4" font-weight="normal" font-style="normal" fill="#332288" text-anchor="end">General</text>
+  <rect x="20.0" y="223.0" width="860.0" height="21.6" rx="0" fill="#F8FAFC" stroke="none" stroke-width="0.0"/>
+  <text x="20.0" y="237.8" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.5" font-weight="normal" font-style="normal" fill="#374151" text-anchor="start">2021-03</text>
+  <text x="78.0" y="237.8" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.7" font-weight="bold" font-style="normal" fill="#111827" text-anchor="start">Yitu_AICare_Bone_Age</text>
+  <text x="236.0" y="237.8" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.5" font-weight="normal" font-style="normal" fill="#374151" text-anchor="start">X-ray bone age</text>
+  <text x="418.0" y="237.8" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="12.5" font-weight="normal" font-style="normal" fill="#6B7280" text-anchor="middle">·</text>
+  <rect x="449.5" y="226.5" width="25.0" height="14.6" rx="2.5" fill="#88CCEE" stroke="#004488" stroke-width="0.8"/>
+  <text x="462.0" y="237.4" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.2" font-weight="bold" font-style="normal" fill="#111827" text-anchor="middle">P</text>
+  <text x="506.0" y="237.8" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="12.5" font-weight="normal" font-style="normal" fill="#6B7280" text-anchor="middle">·</text>
+  <rect x="537.5" y="226.5" width="25.0" height="14.6" rx="2.5" fill="#F7F7F7" stroke="#BBBBBB" stroke-width="0.8"/>
+  <text x="550.0" y="237.4" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="9.2" font-weight="normal" font-style="normal" fill="#555555" text-anchor="middle">NA</text>
+  <rect x="581.5" y="226.5" width="25.0" height="14.6" rx="2.5" fill="#DDCC77" stroke="#997700" stroke-width="0.8"/>
+  <text x="594.0" y="237.4" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.2" font-weight="bold" font-style="normal" fill="#111827" text-anchor="middle">≠</text>
+  <text x="656.0" y="237.8" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.5" font-weight="normal" font-style="normal" fill="#111827" text-anchor="end">1/2</text>
+  <rect x="664.0" y="227.8" width="58.0" height="12.0" rx="0" fill="#E6ECF2" stroke="none" stroke-width="0.0"/>
+  <line x1="664.0" y1="227.8" x2="664.0" y2="239.8" stroke="#111827" stroke-width="0.7"/>
+  <line x1="722.0" y1="227.8" x2="722.0" y2="239.8" stroke="#64748B" stroke-width="0.7"/>
+  <rect x="664.0" y="227.8" width="29.0" height="12.0" rx="0" fill="url(#partialHatch)" stroke="#332288" stroke-width="0.4"/>
+  <text x="740.0" y="237.8" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.4" font-weight="normal" font-style="italic" fill="#332288" text-anchor="start">Risk prose</text>
+  <text x="880.0" y="237.8" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.4" font-weight="bold" font-style="normal" fill="#004488" text-anchor="end">Specific</text>
+  <line x1="20.0" y1="246.6" x2="880.0" y2="246.6" stroke="#CBD5E1" stroke-width="0.7"/>
+  <text x="20.0" y="262.1" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.7" font-weight="bold" font-style="normal" fill="#004488" text-anchor="start">2020–2021 era subtotal (n = 6)</text>
+  <text x="606.5" y="262.1" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.4" font-weight="bold" font-style="normal" fill="#374151" text-anchor="end">Era alignment: 2.3%</text>
+  <text x="656.0" y="262.1" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.5" font-weight="bold" font-style="normal" fill="#004488" text-anchor="end">1/43</text>
+  <rect x="664.0" y="250.6" width="58.0" height="12.0" rx="0" fill="#E6ECF2" stroke="none" stroke-width="0.0"/>
+  <line x1="664.0" y1="250.6" x2="664.0" y2="262.6" stroke="#111827" stroke-width="0.7"/>
+  <line x1="722.0" y1="250.6" x2="722.0" y2="262.6" stroke="#64748B" stroke-width="0.7"/>
+  <rect x="664.0" y="250.6" width="1.3" height="12.0" rx="0" fill="url(#partialHatch)" stroke="#332288" stroke-width="0.4"/>
+  <text x="740.0" y="262.1" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.2" font-weight="bold" font-style="normal" fill="#004488" text-anchor="start">0/6 manual</text>
+  <text x="880.0" y="262.1" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.2" font-weight="bold" font-style="normal" fill="#004488" text-anchor="end">5/6 (83%)</text>
+  <line x1="20.0" y1="271.6" x2="880.0" y2="271.6" stroke="#111827" stroke-width="0.8" stroke-dasharray="3,2.5"/>
+  <text x="20.0" y="292.6" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="11.2" font-weight="bold" font-style="normal" fill="#004488" text-anchor="start">2022–2025 APPROVALS (n = 25 CMDE-reviewed)</text>
+  <text x="20.0" y="313.4" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.5" font-weight="normal" font-style="normal" fill="#374151" text-anchor="start">2022-03</text>
+  <text x="78.0" y="313.4" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.7" font-weight="normal" font-style="normal" fill="#111827" text-anchor="start">uAI-HematomaCare†</text>
+  <text x="236.0" y="313.4" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.5" font-weight="normal" font-style="normal" fill="#374151" text-anchor="start">Head CT hemorrhage</text>
+  <text x="418.0" y="313.4" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="12.5" font-weight="normal" font-style="normal" fill="#6B7280" text-anchor="middle">·</text>
+  <rect x="449.5" y="302.1" width="25.0" height="14.6" rx="2.5" fill="#88CCEE" stroke="#004488" stroke-width="0.8"/>
+  <text x="462.0" y="313.0" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.2" font-weight="bold" font-style="normal" fill="#111827" text-anchor="middle">P</text>
+  <text x="506.0" y="313.4" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="12.5" font-weight="normal" font-style="normal" fill="#6B7280" text-anchor="middle">·</text>
+  <rect x="537.5" y="302.1" width="25.0" height="14.6" rx="2.5" fill="#F7F7F7" stroke="#BBBBBB" stroke-width="0.8"/>
+  <text x="550.0" y="313.0" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="9.2" font-weight="normal" font-style="normal" fill="#555555" text-anchor="middle">NA</text>
+  <rect x="581.5" y="302.1" width="25.0" height="14.6" rx="2.5" fill="#FFFFFF" stroke="#222222" stroke-width="1.2"/>
+  <text x="594.0" y="313.0" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.2" font-weight="bold" font-style="normal" fill="#222222" text-anchor="middle">U</text>
+  <text x="656.0" y="313.4" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.5" font-weight="normal" font-style="normal" fill="#111827" text-anchor="end">1/2</text>
+  <rect x="664.0" y="303.4" width="58.0" height="12.0" rx="0" fill="#E6ECF2" stroke="none" stroke-width="0.0"/>
+  <line x1="664.0" y1="303.4" x2="664.0" y2="315.4" stroke="#111827" stroke-width="0.7"/>
+  <line x1="722.0" y1="303.4" x2="722.0" y2="315.4" stroke="#64748B" stroke-width="0.7"/>
+  <rect x="664.0" y="303.4" width="29.0" height="12.0" rx="0" fill="url(#partialHatch)" stroke="#332288" stroke-width="0.4"/>
+  <text x="740.0" y="313.4" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.4" font-weight="normal" font-style="normal" fill="#882255" text-anchor="start">Manual only</text>
+  <text x="880.0" y="313.4" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.4" font-weight="normal" font-style="normal" fill="#6B7280" text-anchor="end">—</text>
+  <rect x="20.0" y="320.2" width="860.0" height="21.6" rx="0" fill="#F8FAFC" stroke="none" stroke-width="0.0"/>
+  <text x="20.0" y="335.0" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.5" font-weight="normal" font-style="normal" fill="#374151" text-anchor="start">2022-08</text>
+  <text x="78.0" y="335.0" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.7" font-weight="normal" font-style="normal" fill="#111827" text-anchor="start">EndoScreener</text>
+  <text x="236.0" y="335.0" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.5" font-weight="normal" font-style="normal" fill="#374151" text-anchor="start">Colonoscopy polyp</text>
+  <rect x="405.5" y="323.7" width="25.0" height="14.6" rx="2.5" fill="#DDDDDD" stroke="#666666" stroke-width="0.7"/>
+  <text x="418.0" y="334.6" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.2" font-weight="bold" font-style="normal" fill="#111827" text-anchor="middle">I</text>
+  <rect x="449.5" y="323.7" width="25.0" height="14.6" rx="2.5" fill="#88CCEE" stroke="#004488" stroke-width="0.8"/>
+  <text x="462.0" y="334.6" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.2" font-weight="bold" font-style="normal" fill="#111827" text-anchor="middle">P</text>
+  <text x="506.0" y="335.0" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="12.5" font-weight="normal" font-style="normal" fill="#6B7280" text-anchor="middle">·</text>
+  <rect x="537.5" y="323.7" width="25.0" height="14.6" rx="2.5" fill="#88CCEE" stroke="#004488" stroke-width="0.8"/>
+  <text x="550.0" y="334.6" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.2" font-weight="bold" font-style="normal" fill="#111827" text-anchor="middle">P</text>
+  <rect x="581.5" y="323.7" width="25.0" height="14.6" rx="2.5" fill="#F7F7F7" stroke="#BBBBBB" stroke-width="0.8"/>
+  <text x="594.0" y="334.6" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="9.2" font-weight="normal" font-style="normal" fill="#555555" text-anchor="middle">NA</text>
+  <text x="656.0" y="335.0" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.5" font-weight="normal" font-style="normal" fill="#111827" text-anchor="end">2/4</text>
+  <rect x="664.0" y="325.0" width="58.0" height="12.0" rx="0" fill="#E6ECF2" stroke="none" stroke-width="0.0"/>
+  <line x1="664.0" y1="325.0" x2="664.0" y2="337.0" stroke="#111827" stroke-width="0.7"/>
+  <line x1="722.0" y1="325.0" x2="722.0" y2="337.0" stroke="#64748B" stroke-width="0.7"/>
+  <rect x="664.0" y="325.0" width="29.0" height="12.0" rx="0" fill="url(#partialHatch)" stroke="#332288" stroke-width="0.4"/>
+  <text x="740.0" y="335.0" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.4" font-weight="normal" font-style="italic" fill="#332288" text-anchor="start">Risk prose</text>
+  <text x="880.0" y="335.0" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.4" font-weight="normal" font-style="normal" fill="#6B7280" text-anchor="end">—</text>
+  <text x="20.0" y="356.6" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.5" font-weight="normal" font-style="normal" fill="#374151" text-anchor="start">2022-08</text>
+  <text x="78.0" y="356.6" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.7" font-weight="normal" font-style="normal" fill="#111827" text-anchor="start">MY-YD-01</text>
+  <text x="236.0" y="356.6" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.5" font-weight="normal" font-style="normal" fill="#374151" text-anchor="start">Glaucoma fundus</text>
+  <rect x="405.5" y="345.3" width="25.0" height="14.6" rx="2.5" fill="#DDDDDD" stroke="#666666" stroke-width="0.7"/>
+  <text x="418.0" y="356.2" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.2" font-weight="bold" font-style="normal" fill="#111827" text-anchor="middle">I</text>
+  <rect x="449.5" y="345.3" width="25.0" height="14.6" rx="2.5" fill="#88CCEE" stroke="#004488" stroke-width="0.8"/>
+  <text x="462.0" y="356.2" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.2" font-weight="bold" font-style="normal" fill="#111827" text-anchor="middle">P</text>
+  <text x="506.0" y="356.6" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="12.5" font-weight="normal" font-style="normal" fill="#6B7280" text-anchor="middle">·</text>
+  <rect x="537.5" y="345.3" width="25.0" height="14.6" rx="2.5" fill="#F7F7F7" stroke="#BBBBBB" stroke-width="0.8"/>
+  <text x="550.0" y="356.2" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="9.2" font-weight="normal" font-style="normal" fill="#555555" text-anchor="middle">NA</text>
+  <rect x="581.5" y="345.3" width="25.0" height="14.6" rx="2.5" fill="#F7F7F7" stroke="#BBBBBB" stroke-width="0.8"/>
+  <text x="594.0" y="356.2" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="9.2" font-weight="normal" font-style="normal" fill="#555555" text-anchor="middle">NA</text>
+  <text x="656.0" y="356.6" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.5" font-weight="normal" font-style="normal" fill="#111827" text-anchor="end">1/4</text>
+  <rect x="664.0" y="346.6" width="58.0" height="12.0" rx="0" fill="#E6ECF2" stroke="none" stroke-width="0.0"/>
+  <line x1="664.0" y1="346.6" x2="664.0" y2="358.6" stroke="#111827" stroke-width="0.7"/>
+  <line x1="722.0" y1="346.6" x2="722.0" y2="358.6" stroke="#64748B" stroke-width="0.7"/>
+  <rect x="664.0" y="346.6" width="14.5" height="12.0" rx="0" fill="url(#partialHatch)" stroke="#332288" stroke-width="0.4"/>
+  <text x="740.0" y="356.6" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.4" font-weight="normal" font-style="italic" fill="#332288" text-anchor="start">Risk prose</text>
+  <text x="880.0" y="356.6" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.4" font-weight="normal" font-style="normal" fill="#6B7280" text-anchor="end">—</text>
+  <rect x="20.0" y="363.4" width="860.0" height="21.6" rx="0" fill="#F8FAFC" stroke="none" stroke-width="0.0"/>
+  <text x="20.0" y="378.2" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.5" font-weight="normal" font-style="normal" fill="#374151" text-anchor="start">2023-03</text>
+  <text x="78.0" y="378.2" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.7" font-weight="normal" font-style="normal" fill="#111827" text-anchor="start">CCAA.91360</text>
+  <text x="236.0" y="378.2" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.5" font-weight="normal" font-style="normal" fill="#374151" text-anchor="start">Cervical cytology</text>
+  <rect x="405.5" y="366.9" width="25.0" height="14.6" rx="2.5" fill="#88CCEE" stroke="#004488" stroke-width="0.8"/>
+  <text x="418.0" y="377.8" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.2" font-weight="bold" font-style="normal" fill="#111827" text-anchor="middle">P</text>
+  <rect x="449.5" y="366.9" width="25.0" height="14.6" rx="2.5" fill="#88CCEE" stroke="#004488" stroke-width="0.8"/>
+  <text x="462.0" y="377.8" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.2" font-weight="bold" font-style="normal" fill="#111827" text-anchor="middle">P</text>
+  <rect x="493.5" y="366.9" width="25.0" height="14.6" rx="2.5" fill="#88CCEE" stroke="#004488" stroke-width="0.8"/>
+  <text x="506.0" y="377.8" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.2" font-weight="bold" font-style="normal" fill="#111827" text-anchor="middle">P</text>
+  <rect x="537.5" y="366.9" width="25.0" height="14.6" rx="2.5" fill="#F7F7F7" stroke="#BBBBBB" stroke-width="0.8"/>
+  <text x="550.0" y="377.8" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="9.2" font-weight="normal" font-style="normal" fill="#555555" text-anchor="middle">NA</text>
+  <rect x="581.5" y="366.9" width="25.0" height="14.6" rx="2.5" fill="#FFFFFF" stroke="#222222" stroke-width="1.2"/>
+  <text x="594.0" y="377.8" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.2" font-weight="bold" font-style="normal" fill="#222222" text-anchor="middle">U</text>
+  <text x="656.0" y="378.2" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.5" font-weight="normal" font-style="normal" fill="#111827" text-anchor="end">3/6</text>
+  <rect x="664.0" y="368.2" width="58.0" height="12.0" rx="0" fill="#E6ECF2" stroke="none" stroke-width="0.0"/>
+  <line x1="664.0" y1="368.2" x2="664.0" y2="380.2" stroke="#111827" stroke-width="0.7"/>
+  <line x1="722.0" y1="368.2" x2="722.0" y2="380.2" stroke="#64748B" stroke-width="0.7"/>
+  <rect x="664.0" y="368.2" width="29.0" height="12.0" rx="0" fill="url(#partialHatch)" stroke="#332288" stroke-width="0.4"/>
+  <text x="740.0" y="378.2" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.4" font-weight="normal" font-style="normal" fill="#882255" text-anchor="start">Manual only</text>
+  <text x="880.0" y="378.2" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.4" font-weight="normal" font-style="normal" fill="#6B7280" text-anchor="end">—</text>
+  <text x="20.0" y="399.8" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.5" font-weight="normal" font-style="normal" fill="#374151" text-anchor="start">2023-05</text>
+  <text x="78.0" y="399.8" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.7" font-weight="normal" font-style="normal" fill="#111827" text-anchor="start">EndoAngel (EA PC-LGI)</text>
+  <text x="236.0" y="399.8" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.5" font-weight="normal" font-style="normal" fill="#374151" text-anchor="start">Lower-GI endoscopy</text>
+  <rect x="405.5" y="388.5" width="25.0" height="14.6" rx="2.5" fill="#DDDDDD" stroke="#666666" stroke-width="0.7"/>
+  <text x="418.0" y="399.4" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.2" font-weight="bold" font-style="normal" fill="#111827" text-anchor="middle">I</text>
+  <rect x="449.5" y="388.5" width="25.0" height="14.6" rx="2.5" fill="#88CCEE" stroke="#004488" stroke-width="0.8"/>
+  <text x="462.0" y="399.4" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.2" font-weight="bold" font-style="normal" fill="#111827" text-anchor="middle">P</text>
+  <text x="506.0" y="399.8" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="12.5" font-weight="normal" font-style="normal" fill="#6B7280" text-anchor="middle">·</text>
+  <rect x="537.5" y="388.5" width="25.0" height="14.6" rx="2.5" fill="#88CCEE" stroke="#004488" stroke-width="0.8"/>
+  <text x="550.0" y="399.4" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.2" font-weight="bold" font-style="normal" fill="#111827" text-anchor="middle">P</text>
+  <rect x="581.5" y="388.5" width="25.0" height="14.6" rx="2.5" fill="#F7F7F7" stroke="#BBBBBB" stroke-width="0.8"/>
+  <text x="594.0" y="399.4" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="9.2" font-weight="normal" font-style="normal" fill="#555555" text-anchor="middle">NA</text>
+  <text x="656.0" y="399.8" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.5" font-weight="normal" font-style="normal" fill="#111827" text-anchor="end">2/6</text>
+  <rect x="664.0" y="389.8" width="58.0" height="12.0" rx="0" fill="#E6ECF2" stroke="none" stroke-width="0.0"/>
+  <line x1="664.0" y1="389.8" x2="664.0" y2="401.8" stroke="#111827" stroke-width="0.7"/>
+  <line x1="722.0" y1="389.8" x2="722.0" y2="401.8" stroke="#64748B" stroke-width="0.7"/>
+  <rect x="664.0" y="389.8" width="19.3" height="12.0" rx="0" fill="url(#partialHatch)" stroke="#332288" stroke-width="0.4"/>
+  <text x="740.0" y="399.8" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.4" font-weight="normal" font-style="italic" fill="#332288" text-anchor="start">Risk prose</text>
+  <text x="880.0" y="399.8" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.4" font-weight="normal" font-style="normal" fill="#6B7280" text-anchor="end">—</text>
+  <rect x="20.0" y="406.6" width="860.0" height="21.6" rx="0" fill="#F8FAFC" stroke="none" stroke-width="0.0"/>
+  <text x="20.0" y="421.4" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.5" font-weight="normal" font-style="normal" fill="#374151" text-anchor="start">2023-06</text>
+  <text x="78.0" y="421.4" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.7" font-weight="normal" font-style="normal" fill="#111827" text-anchor="start">MY-CJ-01</text>
+  <text x="236.0" y="421.4" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.5" font-weight="normal" font-style="normal" fill="#374151" text-anchor="start">Colonoscopy polyp</text>
+  <rect x="405.5" y="410.1" width="25.0" height="14.6" rx="2.5" fill="#DDDDDD" stroke="#666666" stroke-width="0.7"/>
+  <text x="418.0" y="421.0" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.2" font-weight="bold" font-style="normal" fill="#111827" text-anchor="middle">I</text>
+  <rect x="449.5" y="410.1" width="25.0" height="14.6" rx="2.5" fill="#88CCEE" stroke="#004488" stroke-width="0.8"/>
+  <text x="462.0" y="421.0" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.2" font-weight="bold" font-style="normal" fill="#111827" text-anchor="middle">P</text>
+  <text x="506.0" y="421.4" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="12.5" font-weight="normal" font-style="normal" fill="#6B7280" text-anchor="middle">·</text>
+  <rect x="537.5" y="410.1" width="25.0" height="14.6" rx="2.5" fill="#88CCEE" stroke="#004488" stroke-width="0.8"/>
+  <text x="550.0" y="421.0" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.2" font-weight="bold" font-style="normal" fill="#111827" text-anchor="middle">P</text>
+  <rect x="581.5" y="410.1" width="25.0" height="14.6" rx="2.5" fill="#F7F7F7" stroke="#BBBBBB" stroke-width="0.8"/>
+  <text x="594.0" y="421.0" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="9.2" font-weight="normal" font-style="normal" fill="#555555" text-anchor="middle">NA</text>
+  <text x="656.0" y="421.4" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.5" font-weight="normal" font-style="normal" fill="#111827" text-anchor="end">2/4</text>
+  <rect x="664.0" y="411.4" width="58.0" height="12.0" rx="0" fill="#E6ECF2" stroke="none" stroke-width="0.0"/>
+  <line x1="664.0" y1="411.4" x2="664.0" y2="423.4" stroke="#111827" stroke-width="0.7"/>
+  <line x1="722.0" y1="411.4" x2="722.0" y2="423.4" stroke="#64748B" stroke-width="0.7"/>
+  <rect x="664.0" y="411.4" width="29.0" height="12.0" rx="0" fill="url(#partialHatch)" stroke="#332288" stroke-width="0.4"/>
+  <text x="740.0" y="421.4" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.4" font-weight="normal" font-style="italic" fill="#332288" text-anchor="start">Risk prose</text>
+  <text x="880.0" y="421.4" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.4" font-weight="normal" font-style="normal" fill="#6B7280" text-anchor="end">—</text>
+  <text x="20.0" y="443.0" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.5" font-weight="normal" font-style="normal" fill="#374151" text-anchor="start">2023-07</text>
+  <text x="78.0" y="443.0" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.7" font-weight="normal" font-style="normal" fill="#111827" text-anchor="start">EASYASPECT</text>
+  <text x="236.0" y="443.0" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.5" font-weight="normal" font-style="normal" fill="#374151" text-anchor="start">Ischemic stroke CT</text>
+  <rect x="405.5" y="431.7" width="25.0" height="14.6" rx="2.5" fill="#DDCC77" stroke="#997700" stroke-width="0.8"/>
+  <text x="418.0" y="442.6" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.2" font-weight="bold" font-style="normal" fill="#111827" text-anchor="middle">≠</text>
+  <rect x="449.5" y="431.7" width="25.0" height="14.6" rx="2.5" fill="#88CCEE" stroke="#004488" stroke-width="0.8"/>
+  <text x="462.0" y="442.6" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.2" font-weight="bold" font-style="normal" fill="#111827" text-anchor="middle">P</text>
+  <text x="506.0" y="443.0" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="12.5" font-weight="normal" font-style="normal" fill="#6B7280" text-anchor="middle">·</text>
+  <rect x="537.5" y="431.7" width="25.0" height="14.6" rx="2.5" fill="#F7F7F7" stroke="#BBBBBB" stroke-width="0.8"/>
+  <text x="550.0" y="442.6" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="9.2" font-weight="normal" font-style="normal" fill="#555555" text-anchor="middle">NA</text>
+  <rect x="581.5" y="431.7" width="25.0" height="14.6" rx="2.5" fill="#DDCC77" stroke="#997700" stroke-width="0.8"/>
+  <text x="594.0" y="442.6" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.2" font-weight="bold" font-style="normal" fill="#111827" text-anchor="middle">≠</text>
+  <text x="656.0" y="443.0" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.5" font-weight="normal" font-style="normal" fill="#111827" text-anchor="end">1/3</text>
+  <rect x="664.0" y="433.0" width="58.0" height="12.0" rx="0" fill="#E6ECF2" stroke="none" stroke-width="0.0"/>
+  <line x1="664.0" y1="433.0" x2="664.0" y2="445.0" stroke="#111827" stroke-width="0.7"/>
+  <line x1="722.0" y1="433.0" x2="722.0" y2="445.0" stroke="#64748B" stroke-width="0.7"/>
+  <rect x="664.0" y="433.0" width="19.3" height="12.0" rx="0" fill="url(#partialHatch)" stroke="#332288" stroke-width="0.4"/>
+  <text x="740.0" y="443.0" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.4" font-weight="normal" font-style="normal" fill="#882255" text-anchor="start">Manual only</text>
+  <text x="880.0" y="443.0" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.4" font-weight="normal" font-style="normal" fill="#6B7280" text-anchor="end">—</text>
+  <rect x="20.0" y="449.8" width="860.0" height="21.6" rx="0" fill="#F8FAFC" stroke="none" stroke-width="0.0"/>
+  <text x="20.0" y="464.6" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.5" font-weight="normal" font-style="normal" fill="#374151" text-anchor="start">2023-11</text>
+  <text x="78.0" y="464.6" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.7" font-weight="normal" font-style="normal" fill="#111827" text-anchor="start">LiverMRDoc</text>
+  <text x="236.0" y="464.6" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.5" font-weight="normal" font-style="normal" fill="#374151" text-anchor="start">Liver MRI lesion</text>
+  <text x="418.0" y="464.6" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="12.5" font-weight="normal" font-style="normal" fill="#6B7280" text-anchor="middle">·</text>
+  <rect x="449.5" y="453.3" width="25.0" height="14.6" rx="2.5" fill="#88CCEE" stroke="#004488" stroke-width="0.8"/>
+  <text x="462.0" y="464.2" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.2" font-weight="bold" font-style="normal" fill="#111827" text-anchor="middle">P</text>
+  <rect x="493.5" y="453.3" width="25.0" height="14.6" rx="2.5" fill="#FFFFFF" stroke="#222222" stroke-width="1.2"/>
+  <text x="506.0" y="464.2" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.2" font-weight="bold" font-style="normal" fill="#222222" text-anchor="middle">U</text>
+  <rect x="537.5" y="453.3" width="25.0" height="14.6" rx="2.5" fill="#F7F7F7" stroke="#BBBBBB" stroke-width="0.8"/>
+  <text x="550.0" y="464.2" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="9.2" font-weight="normal" font-style="normal" fill="#555555" text-anchor="middle">NA</text>
+  <rect x="581.5" y="453.3" width="25.0" height="14.6" rx="2.5" fill="#DDCC77" stroke="#997700" stroke-width="0.8"/>
+  <text x="594.0" y="464.2" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.2" font-weight="bold" font-style="normal" fill="#111827" text-anchor="middle">≠</text>
+  <text x="656.0" y="464.6" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.5" font-weight="normal" font-style="normal" fill="#111827" text-anchor="end">1/3</text>
+  <rect x="664.0" y="454.6" width="58.0" height="12.0" rx="0" fill="#E6ECF2" stroke="none" stroke-width="0.0"/>
+  <line x1="664.0" y1="454.6" x2="664.0" y2="466.6" stroke="#111827" stroke-width="0.7"/>
+  <line x1="722.0" y1="454.6" x2="722.0" y2="466.6" stroke="#64748B" stroke-width="0.7"/>
+  <rect x="664.0" y="454.6" width="19.3" height="12.0" rx="0" fill="url(#partialHatch)" stroke="#332288" stroke-width="0.4"/>
+  <text x="740.0" y="464.6" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.4" font-weight="normal" font-style="normal" fill="#882255" text-anchor="start">Manual only</text>
+  <text x="880.0" y="464.6" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.4" font-weight="normal" font-style="normal" fill="#6B7280" text-anchor="end">—</text>
+  <text x="20.0" y="486.2" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.5" font-weight="normal" font-style="normal" fill="#374151" text-anchor="start">2024-03</text>
+  <text x="78.0" y="486.2" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.7" font-weight="normal" font-style="normal" fill="#111827" text-anchor="start">Dr.Wise–AADS</text>
+  <text x="236.0" y="486.2" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.5" font-weight="normal" font-style="normal" fill="#374151" text-anchor="start">Intracranial CTA aneurysm</text>
+  <text x="418.0" y="486.2" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="12.5" font-weight="normal" font-style="normal" fill="#6B7280" text-anchor="middle">·</text>
+  <rect x="449.5" y="474.9" width="25.0" height="14.6" rx="2.5" fill="#88CCEE" stroke="#004488" stroke-width="0.8"/>
+  <text x="462.0" y="485.8" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.2" font-weight="bold" font-style="normal" fill="#111827" text-anchor="middle">P</text>
+  <text x="506.0" y="486.2" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="12.5" font-weight="normal" font-style="normal" fill="#6B7280" text-anchor="middle">·</text>
+  <rect x="537.5" y="474.9" width="25.0" height="14.6" rx="2.5" fill="#F7F7F7" stroke="#BBBBBB" stroke-width="0.8"/>
+  <text x="550.0" y="485.8" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="9.2" font-weight="normal" font-style="normal" fill="#555555" text-anchor="middle">NA</text>
+  <rect x="581.5" y="474.9" width="25.0" height="14.6" rx="2.5" fill="#DDCC77" stroke="#997700" stroke-width="0.8"/>
+  <text x="594.0" y="485.8" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.2" font-weight="bold" font-style="normal" fill="#111827" text-anchor="middle">≠</text>
+  <text x="656.0" y="486.2" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.5" font-weight="normal" font-style="normal" fill="#111827" text-anchor="end">1/3</text>
+  <rect x="664.0" y="476.2" width="58.0" height="12.0" rx="0" fill="#E6ECF2" stroke="none" stroke-width="0.0"/>
+  <line x1="664.0" y1="476.2" x2="664.0" y2="488.2" stroke="#111827" stroke-width="0.7"/>
+  <line x1="722.0" y1="476.2" x2="722.0" y2="488.2" stroke="#64748B" stroke-width="0.7"/>
+  <rect x="664.0" y="476.2" width="19.3" height="12.0" rx="0" fill="url(#partialHatch)" stroke="#332288" stroke-width="0.4"/>
+  <text x="740.0" y="486.2" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.4" font-weight="normal" font-style="normal" fill="#882255" text-anchor="start">Manual only</text>
+  <text x="880.0" y="486.2" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.4" font-weight="normal" font-style="normal" fill="#6B7280" text-anchor="end">—</text>
+  <rect x="20.0" y="493.0" width="860.0" height="21.6" rx="0" fill="#F8FAFC" stroke="none" stroke-width="0.0"/>
+  <text x="20.0" y="507.8" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.5" font-weight="normal" font-style="normal" fill="#374151" text-anchor="start">2024-08</text>
+  <text x="78.0" y="507.8" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.7" font-weight="normal" font-style="normal" fill="#111827" text-anchor="start">IR-CT-AO (A/B)</text>
+  <text x="236.0" y="507.8" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.5" font-weight="normal" font-style="normal" fill="#374151" text-anchor="start">Aortic dissection CTA</text>
+  <text x="418.0" y="507.8" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="12.5" font-weight="normal" font-style="normal" fill="#6B7280" text-anchor="middle">·</text>
+  <rect x="449.5" y="496.5" width="25.0" height="14.6" rx="2.5" fill="#88CCEE" stroke="#004488" stroke-width="0.8"/>
+  <text x="462.0" y="507.4" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.2" font-weight="bold" font-style="normal" fill="#111827" text-anchor="middle">P</text>
+  <rect x="493.5" y="496.5" width="25.0" height="14.6" rx="2.5" fill="#FFFFFF" stroke="#222222" stroke-width="1.2"/>
+  <text x="506.0" y="507.4" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.2" font-weight="bold" font-style="normal" fill="#222222" text-anchor="middle">U</text>
+  <rect x="537.5" y="496.5" width="25.0" height="14.6" rx="2.5" fill="#F7F7F7" stroke="#BBBBBB" stroke-width="0.8"/>
+  <text x="550.0" y="507.4" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="9.2" font-weight="normal" font-style="normal" fill="#555555" text-anchor="middle">NA</text>
+  <rect x="581.5" y="496.5" width="25.0" height="14.6" rx="2.5" fill="#FFFFFF" stroke="#222222" stroke-width="1.2"/>
+  <text x="594.0" y="507.4" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.2" font-weight="bold" font-style="normal" fill="#222222" text-anchor="middle">U</text>
+  <text x="656.0" y="507.8" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.5" font-weight="normal" font-style="normal" fill="#111827" text-anchor="end">1/3</text>
+  <rect x="664.0" y="497.8" width="58.0" height="12.0" rx="0" fill="#E6ECF2" stroke="none" stroke-width="0.0"/>
+  <line x1="664.0" y1="497.8" x2="664.0" y2="509.8" stroke="#111827" stroke-width="0.7"/>
+  <line x1="722.0" y1="497.8" x2="722.0" y2="509.8" stroke="#64748B" stroke-width="0.7"/>
+  <rect x="664.0" y="497.8" width="19.3" height="12.0" rx="0" fill="url(#partialHatch)" stroke="#332288" stroke-width="0.4"/>
+  <text x="740.0" y="507.8" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.4" font-weight="normal" font-style="normal" fill="#882255" text-anchor="start">Manual only</text>
+  <text x="880.0" y="507.8" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.4" font-weight="normal" font-style="normal" fill="#6B7280" text-anchor="end">—</text>
+  <text x="20.0" y="529.4" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.5" font-weight="normal" font-style="normal" fill="#374151" text-anchor="start">2024-08</text>
+  <text x="78.0" y="529.4" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.7" font-weight="normal" font-style="normal" fill="#111827" text-anchor="start">AIneurysm</text>
+  <text x="236.0" y="529.4" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.5" font-weight="normal" font-style="normal" fill="#374151" text-anchor="start">Intracranial MRA aneurysm</text>
+  <text x="418.0" y="529.4" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="12.5" font-weight="normal" font-style="normal" fill="#6B7280" text-anchor="middle">·</text>
+  <rect x="449.5" y="518.1" width="25.0" height="14.6" rx="2.5" fill="#88CCEE" stroke="#004488" stroke-width="0.8"/>
+  <text x="462.0" y="529.0" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.2" font-weight="bold" font-style="normal" fill="#111827" text-anchor="middle">P</text>
+  <rect x="493.5" y="518.1" width="25.0" height="14.6" rx="2.5" fill="#88CCEE" stroke="#004488" stroke-width="0.8"/>
+  <text x="506.0" y="529.0" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.2" font-weight="bold" font-style="normal" fill="#111827" text-anchor="middle">P</text>
+  <rect x="537.5" y="518.1" width="25.0" height="14.6" rx="2.5" fill="#F7F7F7" stroke="#BBBBBB" stroke-width="0.8"/>
+  <text x="550.0" y="529.0" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="9.2" font-weight="normal" font-style="normal" fill="#555555" text-anchor="middle">NA</text>
+  <rect x="581.5" y="518.1" width="25.0" height="14.6" rx="2.5" fill="#DDCC77" stroke="#997700" stroke-width="0.8"/>
+  <text x="594.0" y="529.0" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.2" font-weight="bold" font-style="normal" fill="#111827" text-anchor="middle">≠</text>
+  <text x="656.0" y="529.4" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.5" font-weight="normal" font-style="normal" fill="#111827" text-anchor="end">2/4</text>
+  <rect x="664.0" y="519.4" width="58.0" height="12.0" rx="0" fill="#E6ECF2" stroke="none" stroke-width="0.0"/>
+  <line x1="664.0" y1="519.4" x2="664.0" y2="531.4" stroke="#111827" stroke-width="0.7"/>
+  <line x1="722.0" y1="519.4" x2="722.0" y2="531.4" stroke="#64748B" stroke-width="0.7"/>
+  <rect x="664.0" y="519.4" width="29.0" height="12.0" rx="0" fill="url(#partialHatch)" stroke="#332288" stroke-width="0.4"/>
+  <text x="740.0" y="529.4" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.4" font-weight="normal" font-style="normal" fill="#882255" text-anchor="start">Manual only</text>
+  <text x="880.0" y="529.4" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.4" font-weight="normal" font-style="normal" fill="#6B7280" text-anchor="end">—</text>
+  <rect x="20.0" y="536.2" width="860.0" height="21.6" rx="0" fill="#F8FAFC" stroke="none" stroke-width="0.0"/>
+  <text x="20.0" y="551.0" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.5" font-weight="normal" font-style="normal" fill="#374151" text-anchor="start">2024-09</text>
+  <text x="78.0" y="551.0" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.7" font-weight="normal" font-style="normal" fill="#111827" text-anchor="start">uAI-PulmonaryEmbolism†</text>
+  <text x="236.0" y="551.0" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.5" font-weight="normal" font-style="normal" fill="#374151" text-anchor="start">Pulmonary embolism CTA</text>
+  <text x="418.0" y="551.0" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="12.5" font-weight="normal" font-style="normal" fill="#6B7280" text-anchor="middle">·</text>
+  <rect x="449.5" y="539.7" width="25.0" height="14.6" rx="2.5" fill="#88CCEE" stroke="#004488" stroke-width="0.8"/>
+  <text x="462.0" y="550.6" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.2" font-weight="bold" font-style="normal" fill="#111827" text-anchor="middle">P</text>
+  <text x="506.0" y="551.0" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="12.5" font-weight="normal" font-style="normal" fill="#6B7280" text-anchor="middle">·</text>
+  <rect x="537.5" y="539.7" width="25.0" height="14.6" rx="2.5" fill="#F7F7F7" stroke="#BBBBBB" stroke-width="0.8"/>
+  <text x="550.0" y="550.6" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="9.2" font-weight="normal" font-style="normal" fill="#555555" text-anchor="middle">NA</text>
+  <rect x="581.5" y="539.7" width="25.0" height="14.6" rx="2.5" fill="#FFFFFF" stroke="#222222" stroke-width="1.2"/>
+  <text x="594.0" y="550.6" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.2" font-weight="bold" font-style="normal" fill="#222222" text-anchor="middle">U</text>
+  <text x="656.0" y="551.0" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.5" font-weight="normal" font-style="normal" fill="#111827" text-anchor="end">1/2</text>
+  <rect x="664.0" y="541.0" width="58.0" height="12.0" rx="0" fill="#E6ECF2" stroke="none" stroke-width="0.0"/>
+  <line x1="664.0" y1="541.0" x2="664.0" y2="553.0" stroke="#111827" stroke-width="0.7"/>
+  <line x1="722.0" y1="541.0" x2="722.0" y2="553.0" stroke="#64748B" stroke-width="0.7"/>
+  <rect x="664.0" y="541.0" width="29.0" height="12.0" rx="0" fill="url(#partialHatch)" stroke="#332288" stroke-width="0.4"/>
+  <text x="740.0" y="551.0" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.4" font-weight="normal" font-style="normal" fill="#882255" text-anchor="start">Manual only</text>
+  <text x="880.0" y="551.0" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.4" font-weight="normal" font-style="normal" fill="#6B7280" text-anchor="end">—</text>
+  <text x="20.0" y="572.6" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.5" font-weight="normal" font-style="normal" fill="#374151" text-anchor="start">2024-09</text>
+  <text x="78.0" y="572.6" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.7" font-weight="normal" font-style="normal" fill="#111827" text-anchor="start">uAI-CTA-HeadNeck†</text>
+  <text x="236.0" y="572.6" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.5" font-weight="normal" font-style="normal" fill="#374151" text-anchor="start">Head-neck CTA aneurysm</text>
+  <text x="418.0" y="572.6" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="12.5" font-weight="normal" font-style="normal" fill="#6B7280" text-anchor="middle">·</text>
+  <rect x="449.5" y="561.3" width="25.0" height="14.6" rx="2.5" fill="#88CCEE" stroke="#004488" stroke-width="0.8"/>
+  <text x="462.0" y="572.2" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.2" font-weight="bold" font-style="normal" fill="#111827" text-anchor="middle">P</text>
+  <text x="506.0" y="572.6" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="12.5" font-weight="normal" font-style="normal" fill="#6B7280" text-anchor="middle">·</text>
+  <rect x="537.5" y="561.3" width="25.0" height="14.6" rx="2.5" fill="#F7F7F7" stroke="#BBBBBB" stroke-width="0.8"/>
+  <text x="550.0" y="572.2" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="9.2" font-weight="normal" font-style="normal" fill="#555555" text-anchor="middle">NA</text>
+  <rect x="581.5" y="561.3" width="25.0" height="14.6" rx="2.5" fill="#FFFFFF" stroke="#222222" stroke-width="1.2"/>
+  <text x="594.0" y="572.2" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.2" font-weight="bold" font-style="normal" fill="#222222" text-anchor="middle">U</text>
+  <text x="656.0" y="572.6" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.5" font-weight="normal" font-style="normal" fill="#111827" text-anchor="end">1/3</text>
+  <rect x="664.0" y="562.6" width="58.0" height="12.0" rx="0" fill="#E6ECF2" stroke="none" stroke-width="0.0"/>
+  <line x1="664.0" y1="562.6" x2="664.0" y2="574.6" stroke="#111827" stroke-width="0.7"/>
+  <line x1="722.0" y1="562.6" x2="722.0" y2="574.6" stroke="#64748B" stroke-width="0.7"/>
+  <rect x="664.0" y="562.6" width="19.3" height="12.0" rx="0" fill="url(#partialHatch)" stroke="#332288" stroke-width="0.4"/>
+  <text x="740.0" y="572.6" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.4" font-weight="normal" font-style="normal" fill="#882255" text-anchor="start">Manual only</text>
+  <text x="880.0" y="572.6" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.4" font-weight="normal" font-style="normal" fill="#6B7280" text-anchor="end">—</text>
+  <rect x="20.0" y="579.4" width="860.0" height="21.6" rx="0" fill="#F8FAFC" stroke="none" stroke-width="0.0"/>
+  <text x="20.0" y="594.2" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.5" font-weight="normal" font-style="normal" fill="#374151" text-anchor="start">2024-09</text>
+  <text x="78.0" y="594.2" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.7" font-weight="normal" font-style="normal" fill="#111827" text-anchor="start">Dr.Wise Lung Cancer</text>
+  <text x="236.0" y="594.2" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.5" font-weight="normal" font-style="normal" fill="#374151" text-anchor="start">Chest CT lung nodule</text>
+  <rect x="405.5" y="582.9" width="25.0" height="14.6" rx="2.5" fill="#DDDDDD" stroke="#666666" stroke-width="0.7"/>
+  <text x="418.0" y="593.8" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.2" font-weight="bold" font-style="normal" fill="#111827" text-anchor="middle">I</text>
+  <rect x="449.5" y="582.9" width="25.0" height="14.6" rx="2.5" fill="#88CCEE" stroke="#004488" stroke-width="0.8"/>
+  <text x="462.0" y="593.8" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.2" font-weight="bold" font-style="normal" fill="#111827" text-anchor="middle">P</text>
+  <text x="506.0" y="594.2" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="12.5" font-weight="normal" font-style="normal" fill="#6B7280" text-anchor="middle">·</text>
+  <rect x="537.5" y="582.9" width="25.0" height="14.6" rx="2.5" fill="#F7F7F7" stroke="#BBBBBB" stroke-width="0.8"/>
+  <text x="550.0" y="593.8" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="9.2" font-weight="normal" font-style="normal" fill="#555555" text-anchor="middle">NA</text>
+  <rect x="581.5" y="582.9" width="25.0" height="14.6" rx="2.5" fill="#DDCC77" stroke="#997700" stroke-width="0.8"/>
+  <text x="594.0" y="593.8" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.2" font-weight="bold" font-style="normal" fill="#111827" text-anchor="middle">≠</text>
+  <text x="656.0" y="594.2" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.5" font-weight="normal" font-style="normal" fill="#111827" text-anchor="end">1/3</text>
+  <rect x="664.0" y="584.2" width="58.0" height="12.0" rx="0" fill="#E6ECF2" stroke="none" stroke-width="0.0"/>
+  <line x1="664.0" y1="584.2" x2="664.0" y2="596.2" stroke="#111827" stroke-width="0.7"/>
+  <line x1="722.0" y1="584.2" x2="722.0" y2="596.2" stroke="#64748B" stroke-width="0.7"/>
+  <rect x="664.0" y="584.2" width="19.3" height="12.0" rx="0" fill="url(#partialHatch)" stroke="#332288" stroke-width="0.4"/>
+  <text x="740.0" y="594.2" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.4" font-weight="normal" font-style="normal" fill="#882255" text-anchor="start">Manual only</text>
+  <text x="880.0" y="594.2" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.4" font-weight="normal" font-style="normal" fill="#6B7280" text-anchor="end">—</text>
+  <text x="20.0" y="615.8" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.5" font-weight="normal" font-style="normal" fill="#374151" text-anchor="start">2024-11</text>
+  <text x="78.0" y="615.8" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.7" font-weight="normal" font-style="normal" fill="#111827" text-anchor="start">uAI-AorticDissection†</text>
+  <text x="236.0" y="615.8" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.5" font-weight="normal" font-style="normal" fill="#374151" text-anchor="start">Aortic dissection CTA</text>
+  <text x="418.0" y="615.8" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="12.5" font-weight="normal" font-style="normal" fill="#6B7280" text-anchor="middle">·</text>
+  <rect x="449.5" y="604.5" width="25.0" height="14.6" rx="2.5" fill="#88CCEE" stroke="#004488" stroke-width="0.8"/>
+  <text x="462.0" y="615.4" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.2" font-weight="bold" font-style="normal" fill="#111827" text-anchor="middle">P</text>
+  <text x="506.0" y="615.8" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="12.5" font-weight="normal" font-style="normal" fill="#6B7280" text-anchor="middle">·</text>
+  <rect x="537.5" y="604.5" width="25.0" height="14.6" rx="2.5" fill="#F7F7F7" stroke="#BBBBBB" stroke-width="0.8"/>
+  <text x="550.0" y="615.4" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="9.2" font-weight="normal" font-style="normal" fill="#555555" text-anchor="middle">NA</text>
+  <rect x="581.5" y="604.5" width="25.0" height="14.6" rx="2.5" fill="#FFFFFF" stroke="#222222" stroke-width="1.2"/>
+  <text x="594.0" y="615.4" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.2" font-weight="bold" font-style="normal" fill="#222222" text-anchor="middle">U</text>
+  <text x="656.0" y="615.8" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.5" font-weight="normal" font-style="normal" fill="#111827" text-anchor="end">1/2</text>
+  <rect x="664.0" y="605.8" width="58.0" height="12.0" rx="0" fill="#E6ECF2" stroke="none" stroke-width="0.0"/>
+  <line x1="664.0" y1="605.8" x2="664.0" y2="617.8" stroke="#111827" stroke-width="0.7"/>
+  <line x1="722.0" y1="605.8" x2="722.0" y2="617.8" stroke="#64748B" stroke-width="0.7"/>
+  <rect x="664.0" y="605.8" width="29.0" height="12.0" rx="0" fill="url(#partialHatch)" stroke="#332288" stroke-width="0.4"/>
+  <text x="740.0" y="615.8" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.4" font-weight="normal" font-style="normal" fill="#882255" text-anchor="start">Manual only</text>
+  <text x="880.0" y="615.8" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.4" font-weight="normal" font-style="normal" fill="#6B7280" text-anchor="end">—</text>
+  <rect x="20.0" y="622.6" width="860.0" height="21.6" rx="0" fill="#F8FAFC" stroke="none" stroke-width="0.0"/>
+  <text x="20.0" y="637.4" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.5" font-weight="normal" font-style="normal" fill="#374151" text-anchor="start">2024-12</text>
+  <text x="78.0" y="637.4" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.7" font-weight="normal" font-style="normal" fill="#111827" text-anchor="start">EndoVigilant (HW-ES)</text>
+  <text x="236.0" y="637.4" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.5" font-weight="normal" font-style="normal" fill="#374151" text-anchor="start">Lower-GI endoscopy</text>
+  <rect x="405.5" y="626.1" width="25.0" height="14.6" rx="2.5" fill="#DDDDDD" stroke="#666666" stroke-width="0.7"/>
+  <text x="418.0" y="637.0" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.2" font-weight="bold" font-style="normal" fill="#111827" text-anchor="middle">I</text>
+  <rect x="449.5" y="626.1" width="25.0" height="14.6" rx="2.5" fill="#88CCEE" stroke="#004488" stroke-width="0.8"/>
+  <text x="462.0" y="637.0" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.2" font-weight="bold" font-style="normal" fill="#111827" text-anchor="middle">P</text>
+  <text x="506.0" y="637.4" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="12.5" font-weight="normal" font-style="normal" fill="#6B7280" text-anchor="middle">·</text>
+  <rect x="537.5" y="626.1" width="25.0" height="14.6" rx="2.5" fill="#88CCEE" stroke="#004488" stroke-width="0.8"/>
+  <text x="550.0" y="637.0" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.2" font-weight="bold" font-style="normal" fill="#111827" text-anchor="middle">P</text>
+  <rect x="581.5" y="626.1" width="25.0" height="14.6" rx="2.5" fill="#F7F7F7" stroke="#BBBBBB" stroke-width="0.8"/>
+  <text x="594.0" y="637.0" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="9.2" font-weight="normal" font-style="normal" fill="#555555" text-anchor="middle">NA</text>
+  <text x="656.0" y="637.4" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.5" font-weight="normal" font-style="normal" fill="#111827" text-anchor="end">2/4</text>
+  <rect x="664.0" y="627.4" width="58.0" height="12.0" rx="0" fill="#E6ECF2" stroke="none" stroke-width="0.0"/>
+  <line x1="664.0" y1="627.4" x2="664.0" y2="639.4" stroke="#111827" stroke-width="0.7"/>
+  <line x1="722.0" y1="627.4" x2="722.0" y2="639.4" stroke="#64748B" stroke-width="0.7"/>
+  <rect x="664.0" y="627.4" width="29.0" height="12.0" rx="0" fill="url(#partialHatch)" stroke="#332288" stroke-width="0.4"/>
+  <text x="740.0" y="637.4" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.4" font-weight="normal" font-style="italic" fill="#332288" text-anchor="start">Risk prose</text>
+  <text x="880.0" y="637.4" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.4" font-weight="normal" font-style="normal" fill="#6B7280" text-anchor="end">—</text>
+  <text x="20.0" y="659.0" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.5" font-weight="normal" font-style="normal" fill="#374151" text-anchor="start">2025-02</text>
+  <text x="78.0" y="659.0" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.7" font-weight="normal" font-style="normal" fill="#111827" text-anchor="start">DC-OPGAI-01</text>
+  <text x="236.0" y="659.0" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.5" font-weight="normal" font-style="normal" fill="#374151" text-anchor="start">Dental panoramic caries</text>
+  <text x="418.0" y="659.0" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="12.5" font-weight="normal" font-style="normal" fill="#6B7280" text-anchor="middle">·</text>
+  <rect x="449.5" y="647.7" width="25.0" height="14.6" rx="2.5" fill="#332288" stroke="none" stroke-width="0.0"/>
+  <text x="462.0" y="658.6" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.2" font-weight="bold" font-style="normal" fill="#FFFFFF" text-anchor="middle">D</text>
+  <text x="506.0" y="659.0" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="12.5" font-weight="normal" font-style="normal" fill="#6B7280" text-anchor="middle">·</text>
+  <rect x="537.5" y="647.7" width="25.0" height="14.6" rx="2.5" fill="#F7F7F7" stroke="#BBBBBB" stroke-width="0.8"/>
+  <text x="550.0" y="658.6" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="9.2" font-weight="normal" font-style="normal" fill="#555555" text-anchor="middle">NA</text>
+  <rect x="581.5" y="647.7" width="25.0" height="14.6" rx="2.5" fill="#DDDDDD" stroke="#666666" stroke-width="0.7"/>
+  <text x="594.0" y="658.6" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.2" font-weight="bold" font-style="normal" fill="#111827" text-anchor="middle">I</text>
+  <text x="656.0" y="659.0" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.5" font-weight="normal" font-style="normal" fill="#111827" text-anchor="end">1/2</text>
+  <rect x="664.0" y="649.0" width="58.0" height="12.0" rx="0" fill="#E6ECF2" stroke="none" stroke-width="0.0"/>
+  <line x1="664.0" y1="649.0" x2="664.0" y2="661.0" stroke="#111827" stroke-width="0.7"/>
+  <line x1="722.0" y1="649.0" x2="722.0" y2="661.0" stroke="#64748B" stroke-width="0.7"/>
+  <rect x="664.0" y="649.0" width="29.0" height="12.0" rx="0" fill="#332288" stroke="none" stroke-width="0.0"/>
+  <text x="740.0" y="659.0" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.4" font-weight="normal" font-style="normal" fill="#882255" text-anchor="start">Manual only</text>
+  <text x="880.0" y="659.0" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.4" font-weight="normal" font-style="normal" fill="#6B7280" text-anchor="end">—</text>
+  <rect x="20.0" y="665.8" width="860.0" height="21.6" rx="0" fill="#F8FAFC" stroke="none" stroke-width="0.0"/>
+  <text x="20.0" y="680.6" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.5" font-weight="normal" font-style="normal" fill="#374151" text-anchor="start">2025-02</text>
+  <text x="78.0" y="680.6" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.7" font-weight="normal" font-style="normal" fill="#111827" text-anchor="start">IR-CT-PE (A/B)</text>
+  <text x="236.0" y="680.6" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.5" font-weight="normal" font-style="normal" fill="#374151" text-anchor="start">Pulmonary embolism CTA</text>
+  <text x="418.0" y="680.6" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="12.5" font-weight="normal" font-style="normal" fill="#6B7280" text-anchor="middle">·</text>
+  <rect x="449.5" y="669.3" width="25.0" height="14.6" rx="2.5" fill="#88CCEE" stroke="#004488" stroke-width="0.8"/>
+  <text x="462.0" y="680.2" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.2" font-weight="bold" font-style="normal" fill="#111827" text-anchor="middle">P</text>
+  <text x="506.0" y="680.6" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="12.5" font-weight="normal" font-style="normal" fill="#6B7280" text-anchor="middle">·</text>
+  <rect x="537.5" y="669.3" width="25.0" height="14.6" rx="2.5" fill="#F7F7F7" stroke="#BBBBBB" stroke-width="0.8"/>
+  <text x="550.0" y="680.2" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="9.2" font-weight="normal" font-style="normal" fill="#555555" text-anchor="middle">NA</text>
+  <rect x="581.5" y="669.3" width="25.0" height="14.6" rx="2.5" fill="#FFFFFF" stroke="#222222" stroke-width="1.2"/>
+  <text x="594.0" y="680.2" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.2" font-weight="bold" font-style="normal" fill="#222222" text-anchor="middle">U</text>
+  <text x="656.0" y="680.6" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.5" font-weight="normal" font-style="normal" fill="#111827" text-anchor="end">1/2</text>
+  <rect x="664.0" y="670.6" width="58.0" height="12.0" rx="0" fill="#E6ECF2" stroke="none" stroke-width="0.0"/>
+  <line x1="664.0" y1="670.6" x2="664.0" y2="682.6" stroke="#111827" stroke-width="0.7"/>
+  <line x1="722.0" y1="670.6" x2="722.0" y2="682.6" stroke="#64748B" stroke-width="0.7"/>
+  <rect x="664.0" y="670.6" width="29.0" height="12.0" rx="0" fill="url(#partialHatch)" stroke="#332288" stroke-width="0.4"/>
+  <text x="740.0" y="680.6" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.4" font-weight="normal" font-style="normal" fill="#882255" text-anchor="start">Manual only</text>
+  <text x="880.0" y="680.6" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.4" font-weight="normal" font-style="normal" fill="#6B7280" text-anchor="end">—</text>
+  <text x="20.0" y="702.2" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.5" font-weight="normal" font-style="normal" fill="#374151" text-anchor="start">2025-03</text>
+  <text x="78.0" y="702.2" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.7" font-weight="normal" font-style="normal" fill="#111827" text-anchor="start">Yizhun-DBU</text>
+  <text x="236.0" y="702.2" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.5" font-weight="normal" font-style="normal" fill="#374151" text-anchor="start">Breast ultrasound</text>
+  <rect x="405.5" y="690.9" width="25.0" height="14.6" rx="2.5" fill="#88CCEE" stroke="#004488" stroke-width="0.8"/>
+  <text x="418.0" y="701.8" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.2" font-weight="bold" font-style="normal" fill="#111827" text-anchor="middle">P</text>
+  <rect x="449.5" y="690.9" width="25.0" height="14.6" rx="2.5" fill="#332288" stroke="none" stroke-width="0.0"/>
+  <text x="462.0" y="701.8" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.2" font-weight="bold" font-style="normal" fill="#FFFFFF" text-anchor="middle">D</text>
+  <text x="506.0" y="702.2" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="12.5" font-weight="normal" font-style="normal" fill="#6B7280" text-anchor="middle">·</text>
+  <rect x="537.5" y="690.9" width="25.0" height="14.6" rx="2.5" fill="#FFFFFF" stroke="#222222" stroke-width="1.2"/>
+  <text x="550.0" y="701.8" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.2" font-weight="bold" font-style="normal" fill="#222222" text-anchor="middle">U</text>
+  <rect x="581.5" y="690.9" width="25.0" height="14.6" rx="2.5" fill="#F7F7F7" stroke="#BBBBBB" stroke-width="0.8"/>
+  <text x="594.0" y="701.8" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="9.2" font-weight="normal" font-style="normal" fill="#555555" text-anchor="middle">NA</text>
+  <text x="656.0" y="702.2" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.5" font-weight="normal" font-style="normal" fill="#111827" text-anchor="end">2/3</text>
+  <rect x="664.0" y="692.2" width="58.0" height="12.0" rx="0" fill="#E6ECF2" stroke="none" stroke-width="0.0"/>
+  <line x1="664.0" y1="692.2" x2="664.0" y2="704.2" stroke="#111827" stroke-width="0.7"/>
+  <line x1="722.0" y1="692.2" x2="722.0" y2="704.2" stroke="#64748B" stroke-width="0.7"/>
+  <rect x="664.0" y="692.2" width="19.3" height="12.0" rx="0" fill="#332288" stroke="none" stroke-width="0.0"/>
+  <rect x="683.3" y="692.2" width="0.8" height="12.0" rx="0" fill="#FFFFFF" stroke="none" stroke-width="0.0"/>
+  <rect x="684.1" y="692.2" width="18.5" height="12.0" rx="0" fill="url(#partialHatch)" stroke="#332288" stroke-width="0.4"/>
+  <text x="740.0" y="702.2" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.4" font-weight="normal" font-style="italic" fill="#332288" text-anchor="start">Risk prose</text>
+  <text x="880.0" y="702.2" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.4" font-weight="normal" font-style="normal" fill="#6B7280" text-anchor="end">—</text>
+  <rect x="20.0" y="709.0" width="860.0" height="21.6" rx="0" fill="#F8FAFC" stroke="none" stroke-width="0.0"/>
+  <text x="20.0" y="723.8" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.5" font-weight="normal" font-style="normal" fill="#374151" text-anchor="start">2025-03</text>
+  <text x="78.0" y="723.8" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.7" font-weight="normal" font-style="normal" fill="#111827" text-anchor="start">ITS-200</text>
+  <text x="236.0" y="723.8" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.5" font-weight="normal" font-style="normal" fill="#374151" text-anchor="start">Thyroid ultrasound</text>
+  <rect x="405.5" y="712.5" width="25.0" height="14.6" rx="2.5" fill="#DDDDDD" stroke="#666666" stroke-width="0.7"/>
+  <text x="418.0" y="723.4" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.2" font-weight="bold" font-style="normal" fill="#111827" text-anchor="middle">I</text>
+  <rect x="449.5" y="712.5" width="25.0" height="14.6" rx="2.5" fill="#88CCEE" stroke="#004488" stroke-width="0.8"/>
+  <text x="462.0" y="723.4" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.2" font-weight="bold" font-style="normal" fill="#111827" text-anchor="middle">P</text>
+  <rect x="493.5" y="712.5" width="25.0" height="14.6" rx="2.5" fill="#88CCEE" stroke="#004488" stroke-width="0.8"/>
+  <text x="506.0" y="723.4" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.2" font-weight="bold" font-style="normal" fill="#111827" text-anchor="middle">P</text>
+  <rect x="537.5" y="712.5" width="25.0" height="14.6" rx="2.5" fill="#F7F7F7" stroke="#BBBBBB" stroke-width="0.8"/>
+  <text x="550.0" y="723.4" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="9.2" font-weight="normal" font-style="normal" fill="#555555" text-anchor="middle">NA</text>
+  <rect x="581.5" y="712.5" width="25.0" height="14.6" rx="2.5" fill="#DDCC77" stroke="#997700" stroke-width="0.8"/>
+  <text x="594.0" y="723.4" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.2" font-weight="bold" font-style="normal" fill="#111827" text-anchor="middle">≠</text>
+  <text x="656.0" y="723.8" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.5" font-weight="normal" font-style="normal" fill="#111827" text-anchor="end">2/5</text>
+  <rect x="664.0" y="713.8" width="58.0" height="12.0" rx="0" fill="#E6ECF2" stroke="none" stroke-width="0.0"/>
+  <line x1="664.0" y1="713.8" x2="664.0" y2="725.8" stroke="#111827" stroke-width="0.7"/>
+  <line x1="722.0" y1="713.8" x2="722.0" y2="725.8" stroke="#64748B" stroke-width="0.7"/>
+  <rect x="664.0" y="713.8" width="23.2" height="12.0" rx="0" fill="url(#partialHatch)" stroke="#332288" stroke-width="0.4"/>
+  <text x="740.0" y="723.8" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.4" font-weight="normal" font-style="normal" fill="#882255" text-anchor="start">Manual only</text>
+  <text x="880.0" y="723.8" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.4" font-weight="normal" font-style="normal" fill="#6B7280" text-anchor="end">—</text>
+  <text x="20.0" y="745.4" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.5" font-weight="normal" font-style="normal" fill="#374151" text-anchor="start">2025-07</text>
+  <text x="78.0" y="745.4" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.7" font-weight="normal" font-style="normal" fill="#111827" text-anchor="start">uAI-CT_CerebralPerf.†</text>
+  <text x="236.0" y="745.4" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.5" font-weight="normal" font-style="normal" fill="#374151" text-anchor="start">Cerebral CT perfusion</text>
+  <text x="418.0" y="745.4" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="12.5" font-weight="normal" font-style="normal" fill="#6B7280" text-anchor="middle">·</text>
+  <rect x="449.5" y="734.1" width="25.0" height="14.6" rx="2.5" fill="#88CCEE" stroke="#004488" stroke-width="0.8"/>
+  <text x="462.0" y="745.0" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.2" font-weight="bold" font-style="normal" fill="#111827" text-anchor="middle">P</text>
+  <text x="506.0" y="745.4" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="12.5" font-weight="normal" font-style="normal" fill="#6B7280" text-anchor="middle">·</text>
+  <rect x="537.5" y="734.1" width="25.0" height="14.6" rx="2.5" fill="#F7F7F7" stroke="#BBBBBB" stroke-width="0.8"/>
+  <text x="550.0" y="745.0" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="9.2" font-weight="normal" font-style="normal" fill="#555555" text-anchor="middle">NA</text>
+  <rect x="581.5" y="734.1" width="25.0" height="14.6" rx="2.5" fill="#FFFFFF" stroke="#222222" stroke-width="1.2"/>
+  <text x="594.0" y="745.0" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.2" font-weight="bold" font-style="normal" fill="#222222" text-anchor="middle">U</text>
+  <text x="656.0" y="745.4" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.5" font-weight="normal" font-style="normal" fill="#111827" text-anchor="end">1/2</text>
+  <rect x="664.0" y="735.4" width="58.0" height="12.0" rx="0" fill="#E6ECF2" stroke="none" stroke-width="0.0"/>
+  <line x1="664.0" y1="735.4" x2="664.0" y2="747.4" stroke="#111827" stroke-width="0.7"/>
+  <line x1="722.0" y1="735.4" x2="722.0" y2="747.4" stroke="#64748B" stroke-width="0.7"/>
+  <rect x="664.0" y="735.4" width="29.0" height="12.0" rx="0" fill="url(#partialHatch)" stroke="#332288" stroke-width="0.4"/>
+  <text x="740.0" y="745.4" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.4" font-weight="normal" font-style="normal" fill="#882255" text-anchor="start">Manual only</text>
+  <text x="880.0" y="745.4" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.4" font-weight="normal" font-style="normal" fill="#6B7280" text-anchor="end">—</text>
+  <rect x="20.0" y="752.2" width="860.0" height="21.6" rx="0" fill="#F8FAFC" stroke="none" stroke-width="0.0"/>
+  <text x="20.0" y="767.0" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.5" font-weight="normal" font-style="normal" fill="#374151" text-anchor="start">2025-08</text>
+  <text x="78.0" y="767.0" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.7" font-weight="normal" font-style="normal" fill="#111827" text-anchor="start">uAI-ProstateMR†</text>
+  <text x="236.0" y="767.0" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.5" font-weight="normal" font-style="normal" fill="#374151" text-anchor="start">Prostate MRI contouring</text>
+  <text x="418.0" y="767.0" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="12.5" font-weight="normal" font-style="normal" fill="#6B7280" text-anchor="middle">·</text>
+  <rect x="449.5" y="755.7" width="25.0" height="14.6" rx="2.5" fill="#88CCEE" stroke="#004488" stroke-width="0.8"/>
+  <text x="462.0" y="766.6" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.2" font-weight="bold" font-style="normal" fill="#111827" text-anchor="middle">P</text>
+  <rect x="493.5" y="755.7" width="25.0" height="14.6" rx="2.5" fill="#88CCEE" stroke="#004488" stroke-width="0.8"/>
+  <text x="506.0" y="766.6" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.2" font-weight="bold" font-style="normal" fill="#111827" text-anchor="middle">P</text>
+  <text x="550.0" y="767.0" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="12.5" font-weight="normal" font-style="normal" fill="#6B7280" text-anchor="middle">·</text>
+  <rect x="581.5" y="755.7" width="25.0" height="14.6" rx="2.5" fill="#DDDDDD" stroke="#666666" stroke-width="0.7"/>
+  <text x="594.0" y="766.6" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.2" font-weight="bold" font-style="normal" fill="#111827" text-anchor="middle">I</text>
+  <text x="656.0" y="767.0" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.5" font-weight="normal" font-style="normal" fill="#111827" text-anchor="end">2/3</text>
+  <rect x="664.0" y="757.0" width="58.0" height="12.0" rx="0" fill="#E6ECF2" stroke="none" stroke-width="0.0"/>
+  <line x1="664.0" y1="757.0" x2="664.0" y2="769.0" stroke="#111827" stroke-width="0.7"/>
+  <line x1="722.0" y1="757.0" x2="722.0" y2="769.0" stroke="#64748B" stroke-width="0.7"/>
+  <rect x="664.0" y="757.0" width="38.7" height="12.0" rx="0" fill="url(#partialHatch)" stroke="#332288" stroke-width="0.4"/>
+  <text x="740.0" y="767.0" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.4" font-weight="normal" font-style="normal" fill="#882255" text-anchor="start">Manual only</text>
+  <text x="880.0" y="767.0" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.4" font-weight="normal" font-style="normal" fill="#6B7280" text-anchor="end">—</text>
+  <text x="20.0" y="788.6" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.5" font-weight="normal" font-style="normal" fill="#374151" text-anchor="start">2025-08</text>
+  <text x="78.0" y="788.6" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.7" font-weight="normal" font-style="normal" fill="#111827" text-anchor="start">MC-100i [Cat.22]</text>
+  <text x="236.0" y="788.6" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.5" font-weight="normal" font-style="normal" fill="#374151" text-anchor="start">Blood cell morphology</text>
+  <rect x="405.5" y="777.3" width="25.0" height="14.6" rx="2.5" fill="#88CCEE" stroke="#004488" stroke-width="0.8"/>
+  <text x="418.0" y="788.2" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.2" font-weight="bold" font-style="normal" fill="#111827" text-anchor="middle">P</text>
+  <rect x="449.5" y="777.3" width="25.0" height="14.6" rx="2.5" fill="#88CCEE" stroke="#004488" stroke-width="0.8"/>
+  <text x="462.0" y="788.2" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.2" font-weight="bold" font-style="normal" fill="#111827" text-anchor="middle">P</text>
+  <rect x="493.5" y="777.3" width="25.0" height="14.6" rx="2.5" fill="#88CCEE" stroke="#004488" stroke-width="0.8"/>
+  <text x="506.0" y="788.2" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.2" font-weight="bold" font-style="normal" fill="#111827" text-anchor="middle">P</text>
+  <rect x="537.5" y="777.3" width="25.0" height="14.6" rx="2.5" fill="#FFFFFF" stroke="#222222" stroke-width="1.2"/>
+  <text x="550.0" y="788.2" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.2" font-weight="bold" font-style="normal" fill="#222222" text-anchor="middle">U</text>
+  <rect x="581.5" y="777.3" width="25.0" height="14.6" rx="2.5" fill="#DDDDDD" stroke="#666666" stroke-width="0.7"/>
+  <text x="594.0" y="788.2" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.2" font-weight="bold" font-style="normal" fill="#111827" text-anchor="middle">I</text>
+  <text x="656.0" y="788.6" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.5" font-weight="normal" font-style="normal" fill="#111827" text-anchor="end">5/9</text>
+  <rect x="664.0" y="778.6" width="58.0" height="12.0" rx="0" fill="#E6ECF2" stroke="none" stroke-width="0.0"/>
+  <line x1="664.0" y1="778.6" x2="664.0" y2="790.6" stroke="#111827" stroke-width="0.7"/>
+  <line x1="722.0" y1="778.6" x2="722.0" y2="790.6" stroke="#64748B" stroke-width="0.7"/>
+  <rect x="664.0" y="778.6" width="32.2" height="12.0" rx="0" fill="url(#partialHatch)" stroke="#332288" stroke-width="0.4"/>
+  <text x="740.0" y="788.6" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.4" font-weight="normal" font-style="normal" fill="#882255" text-anchor="start">Manual only</text>
+  <text x="880.0" y="788.6" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.4" font-weight="normal" font-style="normal" fill="#6B7280" text-anchor="end">—</text>
+  <rect x="20.0" y="795.4" width="860.0" height="21.6" rx="0" fill="#F8FAFC" stroke="none" stroke-width="0.0"/>
+  <text x="20.0" y="810.2" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.5" font-weight="normal" font-style="normal" fill="#374151" text-anchor="start">2025-10</text>
+  <text x="78.0" y="810.2" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.7" font-weight="normal" font-style="normal" fill="#111827" text-anchor="start">MIAS-3000</text>
+  <text x="236.0" y="810.2" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.5" font-weight="normal" font-style="normal" fill="#374151" text-anchor="start">Ophthalmic OCT</text>
+  <rect x="405.5" y="798.9" width="25.0" height="14.6" rx="2.5" fill="#88CCEE" stroke="#004488" stroke-width="0.8"/>
+  <text x="418.0" y="809.8" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.2" font-weight="bold" font-style="normal" fill="#111827" text-anchor="middle">P</text>
+  <rect x="449.5" y="798.9" width="25.0" height="14.6" rx="2.5" fill="#332288" stroke="none" stroke-width="0.0"/>
+  <text x="462.0" y="809.8" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.2" font-weight="bold" font-style="normal" fill="#FFFFFF" text-anchor="middle">D</text>
+  <text x="506.0" y="810.2" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="12.5" font-weight="normal" font-style="normal" fill="#6B7280" text-anchor="middle">·</text>
+  <rect x="537.5" y="798.9" width="25.0" height="14.6" rx="2.5" fill="#F7F7F7" stroke="#BBBBBB" stroke-width="0.8"/>
+  <text x="550.0" y="809.8" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="9.2" font-weight="normal" font-style="normal" fill="#555555" text-anchor="middle">NA</text>
+  <rect x="581.5" y="798.9" width="25.0" height="14.6" rx="2.5" fill="#F7F7F7" stroke="#BBBBBB" stroke-width="0.8"/>
+  <text x="594.0" y="809.8" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="9.2" font-weight="normal" font-style="normal" fill="#555555" text-anchor="middle">NA</text>
+  <text x="656.0" y="810.2" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.5" font-weight="normal" font-style="normal" fill="#111827" text-anchor="end">2/3</text>
+  <rect x="664.0" y="800.2" width="58.0" height="12.0" rx="0" fill="#E6ECF2" stroke="none" stroke-width="0.0"/>
+  <line x1="664.0" y1="800.2" x2="664.0" y2="812.2" stroke="#111827" stroke-width="0.7"/>
+  <line x1="722.0" y1="800.2" x2="722.0" y2="812.2" stroke="#64748B" stroke-width="0.7"/>
+  <rect x="664.0" y="800.2" width="19.3" height="12.0" rx="0" fill="#332288" stroke="none" stroke-width="0.0"/>
+  <rect x="683.3" y="800.2" width="0.8" height="12.0" rx="0" fill="#FFFFFF" stroke="none" stroke-width="0.0"/>
+  <rect x="684.1" y="800.2" width="18.5" height="12.0" rx="0" fill="url(#partialHatch)" stroke="#332288" stroke-width="0.4"/>
+  <text x="740.0" y="810.2" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.4" font-weight="normal" font-style="italic" fill="#332288" text-anchor="start">Risk prose</text>
+  <text x="880.0" y="810.2" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.4" font-weight="normal" font-style="normal" fill="#6B7280" text-anchor="end">—</text>
+  <text x="20.0" y="831.8" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.5" font-weight="normal" font-style="normal" fill="#374151" text-anchor="start">2025-11</text>
+  <text x="78.0" y="831.8" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.7" font-weight="normal" font-style="normal" fill="#111827" text-anchor="start">AI-Rad Companion</text>
+  <text x="236.0" y="831.8" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.5" font-weight="normal" font-style="normal" fill="#374151" text-anchor="start">Prostate MRI lesion</text>
+  <text x="418.0" y="831.8" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="12.5" font-weight="normal" font-style="normal" fill="#6B7280" text-anchor="middle">·</text>
+  <rect x="449.5" y="820.5" width="25.0" height="14.6" rx="2.5" fill="#88CCEE" stroke="#004488" stroke-width="0.8"/>
+  <text x="462.0" y="831.4" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.2" font-weight="bold" font-style="normal" fill="#111827" text-anchor="middle">P</text>
+  <text x="506.0" y="831.8" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="12.5" font-weight="normal" font-style="normal" fill="#6B7280" text-anchor="middle">·</text>
+  <rect x="537.5" y="820.5" width="25.0" height="14.6" rx="2.5" fill="#F7F7F7" stroke="#BBBBBB" stroke-width="0.8"/>
+  <text x="550.0" y="831.4" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="9.2" font-weight="normal" font-style="normal" fill="#555555" text-anchor="middle">NA</text>
+  <rect x="581.5" y="820.5" width="25.0" height="14.6" rx="2.5" fill="#DDDDDD" stroke="#666666" stroke-width="0.7"/>
+  <text x="594.0" y="831.4" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.2" font-weight="bold" font-style="normal" fill="#111827" text-anchor="middle">I</text>
+  <text x="656.0" y="831.8" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.5" font-weight="normal" font-style="normal" fill="#111827" text-anchor="end">1/2</text>
+  <rect x="664.0" y="821.8" width="58.0" height="12.0" rx="0" fill="#E6ECF2" stroke="none" stroke-width="0.0"/>
+  <line x1="664.0" y1="821.8" x2="664.0" y2="833.8" stroke="#111827" stroke-width="0.7"/>
+  <line x1="722.0" y1="821.8" x2="722.0" y2="833.8" stroke="#64748B" stroke-width="0.7"/>
+  <rect x="664.0" y="821.8" width="29.0" height="12.0" rx="0" fill="url(#partialHatch)" stroke="#332288" stroke-width="0.4"/>
+  <text x="740.0" y="831.8" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.4" font-weight="normal" font-style="normal" fill="#882255" text-anchor="start">Manual only</text>
+  <text x="880.0" y="831.8" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.4" font-weight="normal" font-style="normal" fill="#6B7280" text-anchor="end">—</text>
+  <line x1="20.0" y1="840.6" x2="880.0" y2="840.6" stroke="#CBD5E1" stroke-width="0.7"/>
+  <text x="20.0" y="856.1" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.7" font-weight="bold" font-style="normal" fill="#004488" text-anchor="start">2022–2025 era subtotal (n = 25)</text>
+  <text x="606.5" y="856.1" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.4" font-weight="bold" font-style="normal" fill="#374151" text-anchor="end">Era alignment: 46.0%</text>
+  <text x="656.0" y="856.1" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.5" font-weight="bold" font-style="normal" fill="#004488" text-anchor="end">40/87</text>
+  <rect x="664.0" y="844.6" width="58.0" height="12.0" rx="0" fill="#E6ECF2" stroke="none" stroke-width="0.0"/>
+  <line x1="664.0" y1="844.6" x2="664.0" y2="856.6" stroke="#111827" stroke-width="0.7"/>
+  <line x1="722.0" y1="844.6" x2="722.0" y2="856.6" stroke="#64748B" stroke-width="0.7"/>
+  <rect x="664.0" y="844.6" width="2.0" height="12.0" rx="0" fill="#332288" stroke="none" stroke-width="0.0"/>
+  <rect x="666.0" y="844.6" width="0.8" height="12.0" rx="0" fill="#FFFFFF" stroke="none" stroke-width="0.0"/>
+  <rect x="666.8" y="844.6" width="23.9" height="12.0" rx="0" fill="url(#partialHatch)" stroke="#332288" stroke-width="0.4"/>
+  <text x="740.0" y="856.1" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.2" font-weight="bold" font-style="normal" fill="#882255" text-anchor="start">18/25 manual</text>
+  <text x="880.0" y="856.1" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.2" font-weight="bold" font-style="normal" fill="#374151" text-anchor="end">0/25 (0%)</text>
+  <line x1="20.0" y1="864.6" x2="880.0" y2="864.6" stroke="#111827" stroke-width="1.0"/>
+  <text x="506.0" y="877.6" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="9.6" font-weight="normal" font-style="italic" fill="#374151" text-anchor="middle">Comparison-level role share (%)</text>
+  <text x="20.0" y="893.6" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.6" font-weight="bold" font-style="normal" fill="#111827" text-anchor="start">All 31 reviews (142 clauses; 130 comps., 31.5% aligned)</text>
+  <text x="418.0" y="893.6" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.3" font-weight="bold" font-style="normal" fill="#374151" text-anchor="middle">12%</text>
+  <text x="462.0" y="893.6" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.3" font-weight="bold" font-style="normal" fill="#374151" text-anchor="middle">67%</text>
+  <text x="506.0" y="893.6" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.3" font-weight="bold" font-style="normal" fill="#374151" text-anchor="middle">33%</text>
+  <text x="550.0" y="893.6" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.3" font-weight="bold" font-style="normal" fill="#374151" text-anchor="middle">33%</text>
+  <text x="594.0" y="893.6" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.3" font-weight="bold" font-style="normal" fill="#374151" text-anchor="middle">0%</text>
+  <text x="656.0" y="893.6" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.6" font-weight="bold" font-style="normal" fill="#111827" text-anchor="end">41/130</text>
+  <rect x="664.0" y="882.1" width="58.0" height="12.0" rx="0" fill="#E6ECF2" stroke="none" stroke-width="0.0"/>
+  <line x1="664.0" y1="882.1" x2="664.0" y2="894.1" stroke="#111827" stroke-width="0.7"/>
+  <line x1="722.0" y1="882.1" x2="722.0" y2="894.1" stroke="#64748B" stroke-width="0.7"/>
+  <rect x="664.0" y="882.1" width="1.3" height="12.0" rx="0" fill="#332288" stroke="none" stroke-width="0.0"/>
+  <rect x="665.3" y="882.1" width="0.8" height="12.0" rx="0" fill="#FFFFFF" stroke="none" stroke-width="0.0"/>
+  <rect x="666.1" y="882.1" width="16.2" height="12.0" rx="0" fill="url(#partialHatch)" stroke="#332288" stroke-width="0.4"/>
+  <text x="740.0" y="893.6" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.2" font-weight="bold" font-style="normal" fill="#882255" text-anchor="start">18/31 (58%)</text>
+  <text x="880.0" y="893.6" font-family="Palatino, Baskerville, Georgia, 'Times New Roman', serif" font-size="10.2" font-weight="bold" font-style="normal" fill="#374151" text-anchor="end">5/31 (16%)</text>
+  <line x1="20.0" y1="902.6" x2="880.0" y2="902.6" stroke="#111827" stroke-width="0.9"/>
+</svg>

@@ -25,11 +25,11 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 ================================================================================
-PART II: DATA, TEMPLATES, MANIFEST, AND FIGURES (data/, outputs/) — CC BY 4.0
+PART II: DATA, TEMPLATES, MANIFEST, AND FIGURES (data/, supplement/, outputs/) — CC BY 4.0
 ================================================================================
 
 The structured derived tabular datasets under data/derived/, source metadata
-manifest at data/source-manifest.csv, and generated figures under
+manifest at data/source-manifest.csv, supplementary tables and figures under supplement/, and generated figures under
 outputs/figures/ are licensed under the Creative Commons Attribution 4.0
 International License (CC BY 4.0).
 
